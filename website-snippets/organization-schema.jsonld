@@ -1,0 +1,28 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://www.windgroove.com/#organization",
+  "name": "WindGroove",
+  "url": "https://www.windgroove.com",
+  "email": "support@windgroove.com",
+  "telephone": "+1-213-465-8383",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "support@windgroove.com",
+    "telephone": "+1-213-465-8383",
+    "areaServed": "US",
+    "availableLanguage": "en"
+  },
+  "sameAs": [
+    "https://github.com/Semanta-Lab/Windgroove"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "17745 Valley Blvd",
+    "addressLocality": "City of Industry",
+    "addressRegion": "CA",
+    "postalCode": "91744",
+    "addressCountry": "US"
+  }
+}

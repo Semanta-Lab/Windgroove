@@ -1,0 +1,502 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is WindGroove AirFi One?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A 48-inch flush-mount smart DC ceiling fan (up to 4,500 CFM, 6 reversible speeds, as quiet as 45 dB) with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo, a 2000-lumen dimmable main light and an RGB ambient ring."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the model number?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "WG-A1-001."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who makes AirFi One?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "WindGroove, a smart home brand based in Los Angeles, California. The team comes from EG Group and has over a decade of experience in the global home products industry."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does \"co-engineered with Jamo\" mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "WindGroove developed the AirFi One audio system together with Jamo, a Danish loudspeaker brand."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is AirFi One a ceiling fan with a speaker attached?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The fan, speaker enclosure and lighting share one housing and one control system."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there more than one size?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. AirFi One comes in one size: 48 inches."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much air does AirFi One move?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Up to 4,500 CFM."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What kind of motor does it have?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A 32 W DC motor with 6 speeds."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it have a reverse (winter) mode?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The motor is reversible."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it have a timer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Press and hold the fan power button on the remote to enter timer mode, then use the buttons to set the timer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How quiet is the fan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As low as 45 dB."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do the blades attach?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The 3 blades click into place without individual blade screws."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does AirFi One weigh?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "12 kg (about 26.5 lb)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How tall is the fixture?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "334 mm (about 13 in)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it a flush-mount or downrod fan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Flush mount."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What size room does AirFi One need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An open area at least 9 ft (108 in) across, so the blade tips are at least 30 in from any wall or obstruction. See <a href=\"https://github.com/Semanta-Lab/Windgroove/blob/main/docs/room-sizing.md\">room-sizing.md</a>."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How high does my ceiling need to be?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The bottom of the blades must be at least 7 ft above the floor. The fixture is about 13 in tall."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I install it in a bathroom, on a porch or outdoors?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. AirFi One is for dry indoor rooms only. Bathrooms and patios need a fan rated for moisture and outdoor exposure."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which rooms suit AirFi One?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dry indoor rooms with enough clearance: living rooms, bedrooms, kitchens, studios, home offices and game rooms."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How powerful is the speaker?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "80 W RMS in total: a 5.25-inch woofer (50 W RMS) and two 1.5-inch mid-high drivers (15 W RMS each), with passive radiators and DSP tuning."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is the sound directed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The woofer faces down; the two mid-high drivers face outward with waveguides."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the frequency response?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "45 Hz – 20 kHz (−10 dB, with EQ enabled)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I adjust the EQ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. EQ presets in the WindGroove app adjust the bass, midrange and treble balance. Open audio controls from the music-note button."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I play music on AirFi One?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pair your phone, tablet or computer over Bluetooth and play from any app."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does AirFi One support Wi-Fi streaming?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Music plays over Bluetooth only. The app does not stream music."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I control music from the remote?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The remote has music playback controls."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can several AirFi One fans play the same music?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Multiple units can play the same music in sync."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can AirFi One replace my soundbar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not for TV dialogue. WindGroove states AirFi One is not a substitute for a soundbar when you want clear TV dialogue."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is AirFi One a whole-home audio system?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It is not a professionally installed whole-home audio system."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How bright is the light?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The main light is 2000 lumens with CRI 90, from a 15 W LED."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I change the colour temperature?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes: 3000K (warm), 4000K (neutral) and 6500K (cool daylight)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the light dimmable?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, from 10% to 100%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the RGB ring?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A ring of 300 RGB LEDs with 6 preset modes, including music sync, and lighting memory."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use only the fan, only the light or only the speaker?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The fan, main light, RGB light and speaker each work on their own or together."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need Wi-Fi to use AirFi One?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The included remote controls the fan, lights and music playback; music plays over Bluetooth."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the WindGroove app do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Device setup, fan and lighting control, EQ, scenes and settings. It does not stream music."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the app on iPhone and Android?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The WindGroove app is on the App Store and Google Play."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does AirFi One work with 5 GHz Wi-Fi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It has a dual-band 2.4 GHz / 5 GHz module and can join either band."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does AirFi One work with Alexa and Google Home?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, after it is connected to Wi-Fi through the WindGroove app."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What battery does the remote use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A coin-cell battery. Keep batteries away from children; swallowing one can cause serious injury."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need an electrician?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A licensed electrician is recommended. They should confirm the ceiling has fan-rated support and suitable wiring."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What wiring does AirFi One need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Black (line), white (neutral) and ground."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What voltage does it use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "100–240 V~, 50/60 Hz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does installation take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "With a fan-rated box and compatible wiring already in place, the fixture can be mounted in as little as about 5 minutes. Replacing a box or running new wiring takes longer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I install it where I have a light fixture now?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only if the ceiling box is rated for ceiling fans."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is installation included in the price?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I check before the electrician leaves?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Test all fan speeds and reverse, the main light, the RGB ring, the remote and Bluetooth music."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does AirFi One cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "See the <a href=\"https://www.windgroove.com/products/windgroove-airfione\">product page</a> for the current price. Promotions change often."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What payment methods are accepted?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PayPal and major credit cards. Klarna instalments are available subject to approval."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the warranty?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A 2-year limited warranty from the original purchase date. Qualifying defects are handled by replacing the unit with a new one; WindGroove does not provide repairs or spare parts under the warranty."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the warranty not cover?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Improper installation, misuse, abuse, accidents, unauthorized modification and extreme environmental conditions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to register the warranty?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No registration is required. Contact Customer Support for authorization before returning a unit; proof of purchase may be required."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a trial period?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can install and use AirFi One during the first 7 calendar days after delivery and request a return within those 7 days. One prepaid return label is provided after authorization. Installation and removal costs are yours."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the standard return policy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Return requests can be submitted within 20 calendar days of delivery for products that are unused, uninstalled and in original packaging with all parts. The 20-day window does not extend the 7-day trial."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who pays return shipping?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You pay for change-of-mind returns. WindGroove pays for defects, wrong items and shipping damage."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a restocking fee?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No, not for eligible authorized returns."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is shipping free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, standard shipping is free to the 48 contiguous U.S. states."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does delivery take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "1–3 business days processing, then about 5–7 business days in transit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you ship to Alaska, Hawaii or outside the U.S.?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Contact WindGroove with your full address before ordering."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a trade or bulk programme?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Designers, contractors, hospitality teams and other professionals can apply to the Trade Program."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I contact support?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Email support@windgroove.com or call +1 (213) 465-8383, Monday–Friday, 10:00 AM–4:00 PM PT."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I see AirFi One in person?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, at the showroom: 17745 Valley Blvd, City of Industry, CA 91744, Monday–Saturday 11:00–19:00."
+      }
+    }
+  ]
+}

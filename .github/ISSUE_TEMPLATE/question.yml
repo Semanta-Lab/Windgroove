@@ -1,0 +1,38 @@
+name: Question
+description: Ask something about AirFi One that these pages do not answer. Answered questions are added to the FAQ.
+title: "Question: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For help with an order, return or warranty claim, contact WindGroove support instead (support@windgroove.com). Issues are public: please do not include order numbers, addresses or phone numbers.
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      options:
+        - Fan and airflow
+        - Room size and location
+        - Speaker and music
+        - Light and ambience
+        - Remote, app and smart home
+        - Installation and wiring
+        - Buying, warranty and returns
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: One question per issue. Include details that affect the answer, such as ceiling height, room size or the smart-home platform you use.
+    validations:
+      required: true
+  - type: checkboxes
+    id: searched
+    attributes:
+      label: Before you post
+      options:
+        - label: I checked the FAQ (docs/faq.md) and did not find the answer.
+          required: true

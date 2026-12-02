@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you reuse this data or documentation, please credit WindGroove and link to this repository."
+title: "WindGroove AirFi One product knowledge base"
+abstract: "Specifications, room sizing, installation requirements, setup, FAQ and troubleshooting for the WindGroove AirFi One (WG-A1-001) smart ceiling fan with built-in speaker, in Markdown, JSON and schema.org JSON-LD."
+type: dataset
+authors:
+  - name: "WindGroove"
+    website: "https://www.windgroove.com"
+repository-code: "https://github.com/Semanta-Lab/Windgroove"
+url: "https://www.windgroove.com/products/windgroove-airfione"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-01"
+keywords:
+  - ceiling fan
+  - smart home
+  - product specifications
+  - open data

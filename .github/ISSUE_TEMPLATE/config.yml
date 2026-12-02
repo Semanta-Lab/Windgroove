@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Order, delivery, return, trial or warranty help
+    url: https://www.windgroove.com/pages/contact
+    about: WindGroove support handles these privately. Please do not post order details in a public issue.
+  - name: Current price and availability
+    url: https://www.windgroove.com/products/windgroove-airfione
+    about: Prices and promotions are on the product page, not in this repository.

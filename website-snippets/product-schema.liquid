@@ -1,0 +1,52 @@
+{% comment %}
+  Product structured data for https://www.windgroove.com/products/windgroove-airfione
+  Shopify: Online Store > Themes > Edit code > product template.
+  The theme usually prints its own Product JSON-LD: replace it or merge these properties into it,
+  so the page has one Product block.
+  Price and availability are Liquid variables so they never go stale.
+  Do NOT add aggregateRating unless it is generated from real, on-page customer reviews.
+  Static facts must match data/airfi-one-specs.json in the knowledge base repository.
+{% endcomment %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "WindGroove AirFi One",
+  "brand": { "@type": "Brand", "name": "WindGroove" },
+  "description": "48-inch flush-mount smart DC ceiling fan, up to 4,500 CFM, 6 speeds, reversible, as quiet as 45 dB, with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo and a 2000-lumen dimmable light with RGB ambient ring. Works with Alexa and Google Home.",
+  "url": "https://www.windgroove.com/products/windgroove-airfione",
+  "category": "Ceiling Fans",
+  "model": "WG-A1-001",
+  "mpn": "WG-A1-001",
+  "sku": "WG-A1-001",
+  "weight": { "@type": "QuantitativeValue", "value": 12, "unitCode": "KGM" },
+  "additionalProperty": [
+    { "@type": "PropertyValue", "name": "Fan diameter", "value": "48 in" },
+    { "@type": "PropertyValue", "name": "Airflow", "value": "Up to 4,500 CFM" },
+    { "@type": "PropertyValue", "name": "Motor", "value": "32 W DC, 6 speeds, reversible" },
+    { "@type": "PropertyValue", "name": "Speaker output", "value": "80 W RMS" },
+    { "@type": "PropertyValue", "name": "Main light", "value": "2000 lm, 15 W LED, CRI 90, 3000K/4000K/6500K" },
+    { "@type": "PropertyValue", "name": "Ambient light", "value": "RGB, 6 modes, music sync" },
+    { "@type": "PropertyValue", "name": "Location", "value": "Dry indoor" },
+    { "@type": "PropertyValue", "name": "Voice control", "value": "Amazon Alexa, Google Home" }
+  ],
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "USD",
+    "price": "{{ product.price | money_without_currency | remove: ',' }}",
+    "availability": "https://schema.org/{% if product.available %}InStock{% else %}OutOfStock{% endif %}",
+    "url": "https://www.windgroove.com/products/windgroove-airfione",
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "USD" },
+      "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "US" }
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": "US",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 20
+    }
+  }
+}
+</script>

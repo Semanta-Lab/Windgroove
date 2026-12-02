@@ -1,0 +1,17 @@
+# Changelog
+
+Versions are tagged when product facts change. Each release attaches `data/airfi-one-specs.json` and `llms-full.txt`.
+
+## Unreleased
+- Added motor power (32 W) and main light power (15 W LED) from the product page, checked 2026-12-02
+- Added a JSON Schema for the spec file, a schema.org `Product` file without price (`data/airfi-one.jsonld`), `llms-full.txt`, and `FAQPage` / `Organization` snippets for windgroove.com
+- Added `scripts/kb.py`: generates the derived files and checks that every number in the prose matches the spec file
+- Added issue forms for corrections and unanswered questions, contributing, support and security pages, and citation metadata
+- `LICENSE` now holds the full CC BY 4.0 text; the copyright and trademark notice moved to `NOTICE.md`
+- `website-snippets/product-schema.jsonld` renamed to `product-schema.liquid` (it is a Shopify Liquid snippet, not plain JSON-LD); availability is now dynamic
+- Replaced placeholder repository links in `llms.txt`
+
+## v1.0.0 — 2026-12-01
+- Initial release: AirFi One specifications, room sizing, installation checklist, smart-home setup, FAQ, troubleshooting, comparisons, press kit
+- Filled specs from the installation manual and refund policy (model, weight, mounting, wiring, voltage, app platforms, warranty and trial terms)
+- Machine-readable specs (`data/airfi-one-specs.json`) and schema.org snippet

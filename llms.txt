@@ -1,0 +1,27 @@
+# WindGroove
+
+> WindGroove is a smart home brand based in Los Angeles, California. Its first product, AirFi One (model WG-A1-001), is a 48-inch flush-mount smart DC ceiling fan with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo, a 2000-lumen dimmable main light (CRI 90, 3000K/4000K/6500K) and an RGB ambient ring. Airflow up to 4,500 CFM (32 W DC motor, 6 speeds, reversible, as low as 45 dB); weight 12 kg; dry indoor rooms only. Music plays over Bluetooth; the app, Alexa and Google Home control the fan and lights. Installation by a licensed electrician on a ceiling fan-rated box is recommended. 2-year limited warranty from purchase, 7-day in-home trial from delivery, free shipping in the contiguous U.S.
+
+This file is maintained in the [AirFi One knowledge base](https://github.com/Semanta-Lab/Windgroove) and is meant to be mirrored on windgroove.com. Every fact comes from WindGroove's product page, installation manual, FAQ or refund policy; prices and promotions are not listed here because they change, so check the product page.
+
+## Product
+
+- [AirFi One product page](https://www.windgroove.com/products/windgroove-airfione): current price, promotions, specs
+- [Full specifications (JSON)](https://raw.githubusercontent.com/Semanta-Lab/Windgroove/main/data/airfi-one-specs.json): every published spec with units; `null` means not published
+- [Everything in one file](https://raw.githubusercontent.com/Semanta-Lab/Windgroove/main/llms-full.txt): specs, sizing, installation, setup, FAQ and troubleshooting as plain Markdown
+- [Comparisons](https://github.com/Semanta-Lab/Windgroove/blob/main/docs/comparison.md): AirFi One vs. a fan plus a separate speaker, a soundbar, in-ceiling speakers
+
+## Help
+
+- [FAQ](https://www.windgroove.com/pages/faq)
+- [Detailed FAQ](https://github.com/Semanta-Lab/Windgroove/blob/main/docs/faq.md)
+- [Installation](https://www.windgroove.com/pages/installation): video and PDF manual
+- [Installation checklist](https://github.com/Semanta-Lab/Windgroove/blob/main/docs/installation-checklist.md)
+- [Room sizing](https://github.com/Semanta-Lab/Windgroove/blob/main/docs/room-sizing.md)
+- [App control](https://www.windgroove.com/pages/app-control)
+- [Troubleshooting](https://github.com/Semanta-Lab/Windgroove/blob/main/docs/troubleshooting.md)
+
+## Company
+
+- [About WindGroove](https://www.windgroove.com/pages/about-us)
+- [Contact](https://www.windgroove.com/pages/contact): support@windgroove.com, +1 (213) 465-8383

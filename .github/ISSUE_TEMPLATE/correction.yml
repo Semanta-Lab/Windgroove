@@ -1,0 +1,41 @@
+name: Correction
+description: A value here is wrong, out of date, or differs from windgroove.com or the manual.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Issues are public: please do not include order numbers, addresses or phone numbers.
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      description: File and section, for example "README.md, Fan specifications" or "data/airfi-one-specs.json, fan.weight_kg".
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What it says now
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source
+      description: A link to the windgroove.com page, or the page number in the installation manual, that shows the correct value. Reviews and retailer listings are not accepted as sources.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+    validations:
+      required: false

@@ -1,0 +1,173 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "@id": "https://www.windgroove.com/products/windgroove-airfione#product",
+  "name": "WindGroove AirFi One",
+  "description": "48-inch flush-mount smart DC ceiling fan (up to 4,500 CFM, 6 reversible speeds, as quiet as 45 dB) with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo and a 2000-lumen light with an RGB ambient ring.",
+  "url": "https://www.windgroove.com/products/windgroove-airfione",
+  "category": "Ceiling Fans",
+  "brand": {
+    "@type": "Brand",
+    "name": "WindGroove"
+  },
+  "manufacturer": {
+    "@type": "Organization",
+    "name": "WindGroove",
+    "url": "https://www.windgroove.com"
+  },
+  "model": "WG-A1-001",
+  "mpn": "WG-A1-001",
+  "sku": "WG-A1-001",
+  "weight": {
+    "@type": "QuantitativeValue",
+    "value": 12,
+    "unitCode": "KGM"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Blade span",
+      "value": 48,
+      "unitCode": "INH"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Height",
+      "value": 334,
+      "unitCode": "MMT"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Mounting",
+      "value": "flush mount"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Blades",
+      "value": 3
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Motor type",
+      "value": "DC"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Motor power",
+      "value": 32,
+      "unitCode": "WTT"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Fan speeds",
+      "value": 6
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Reversible",
+      "value": true
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Maximum airflow (CFM)",
+      "value": 4500
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Minimum fan noise",
+      "value": 45,
+      "unitCode": "2N"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Rated input",
+      "value": "100-240 V~, 50/60 Hz"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Location rating",
+      "value": "dry indoor"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Speaker output (RMS)",
+      "value": 80,
+      "unitCode": "WTT"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Woofer size",
+      "value": 5.25,
+      "unitCode": "INH"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Frequency response",
+      "value": "45 Hz – 20 kHz (-10 dB, EQ enabled)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Music source",
+      "value": "Bluetooth"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Wi-Fi music streaming",
+      "value": false
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Main light output",
+      "value": 2000,
+      "unitCode": "LUM"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Main light power",
+      "value": 15,
+      "unitCode": "WTT"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Colour rendering index (CRI)",
+      "value": 90
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Colour temperatures (K)",
+      "value": "3000, 4000, 6500"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Dimming range (%)",
+      "value": "10–100"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Ambient light",
+      "value": "300 RGB LEDs, 6 preset modes"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Voice assistants",
+      "value": "Amazon Alexa, Google Home"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Wi-Fi bands (GHz)",
+      "value": "2.4, 5"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Warranty",
+      "value": "2-year limited"
+    }
+  ],
+  "subjectOf": {
+    "@type": "Dataset",
+    "name": "AirFi One specifications",
+    "url": "https://raw.githubusercontent.com/Semanta-Lab/Windgroove/main/data/airfi-one-specs.json",
+    "dateModified": "2026-12-01",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}
