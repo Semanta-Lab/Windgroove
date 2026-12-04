@@ -6,7 +6,7 @@ type: dataset
 authors:
   - name: "WindGroove"
     website: "https://www.windgroove.com"
-repository-code: "https://github.com/Semanta-Lab/Windgroove"
+repository-code: "https://github.com/windgroove/Windgroove"
 url: "https://www.windgroove.com/products/windgroove-airfione"
 license: CC-BY-4.0
 version: "1.0.0"

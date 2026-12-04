@@ -172,7 +172,7 @@
   "subjectOf": {
     "@type": "Dataset",
     "name": "AirFi One specifications",
-    "url": "https://raw.githubusercontent.com/Semanta-Lab/Windgroove/main/data/airfi-one-specs.json",
+    "url": "https://raw.githubusercontent.com/windgroove/Windgroove/main/data/airfi-one-specs.json",
     "dateModified": "2026-12-01",
     "license": "https://creativecommons.org/licenses/by/4.0/"
   }

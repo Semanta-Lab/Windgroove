@@ -8,7 +8,7 @@ You may share and adapt this material for any purpose, including commercially, p
 
 ## Suggested credit
 
-> Source: WindGroove AirFi One knowledge base, CC BY 4.0, https://github.com/Semanta-Lab/Windgroove
+> Source: WindGroove AirFi One knowledge base, CC BY 4.0, https://github.com/windgroove/Windgroove
 
 ## Trademarks and images
 

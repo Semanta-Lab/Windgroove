@@ -9,7 +9,7 @@
 Stable raw URL for integrations:
 
 ```
-https://raw.githubusercontent.com/Semanta-Lab/Windgroove/main/data/airfi-one-specs.json
+https://raw.githubusercontent.com/windgroove/Windgroove/main/data/airfi-one-specs.json
 ```
 
 ## Conventions

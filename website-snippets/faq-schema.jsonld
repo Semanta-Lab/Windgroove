@@ -127,7 +127,7 @@
       "name": "What size room does AirFi One need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "An open area at least 9 ft (108 in) across, so the blade tips are at least 30 in from any wall or obstruction. See <a href=\"https://github.com/Semanta-Lab/Windgroove/blob/main/docs/room-sizing.md\">room-sizing.md</a>."
+        "text": "An open area at least 9 ft (108 in) across, so the blade tips are at least 30 in from any wall or obstruction. See <a href=\"https://github.com/windgroove/Windgroove/blob/main/docs/room-sizing.md\">room-sizing.md</a>."
       }
     },
     {

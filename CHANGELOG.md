@@ -3,6 +3,7 @@
 Versions are tagged when product facts change. Each release attaches `data/airfi-one-specs.json` and `llms-full.txt`.
 
 ## Unreleased
+- 2026-12-04: Transferred the existing repository to the independent windgroove organization and updated canonical repository, citation, schema and dataset source URLs.
 - 2026-12-04: Aligned Wi-Fi with the current official FAQ (2.4 GHz and 5 GHz), superseding the earlier single-band entry below; clarified return shipping exceptions and added field-level provenance. The full-audit date remains unchanged; only rechecked records receive a new verification date.
 - Published the knowledge base as the Hugging Face dataset `windgroove/airfi-one-knowledge-base` (FAQ, spec statements, documents) and linked it from README and llms.txt
 - Added the installation subsidy (no amount; it changes with offers) and that claiming it ends return eligibility; noted that promotions can extend the trial window (schema 2.1)

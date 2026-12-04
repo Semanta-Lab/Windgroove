@@ -30,7 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # The one place the repository address lives for generated files. After a transfer
 # or rename, change it here, run `build`, and fix what `check` reports.
-REPO_SLUG = "Semanta-Lab/Windgroove"
+REPO_SLUG = "windgroove/Windgroove"
 DEFAULT_BRANCH = "main"
 REPO_URL = f"https://github.com/{REPO_SLUG}"
 BLOB_URL = f"{REPO_URL}/blob/{DEFAULT_BRANCH}"

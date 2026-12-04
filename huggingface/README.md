@@ -41,7 +41,7 @@ Use it to ground answers about AirFi One in a retrieval (RAG) system, as referen
 
 **Wi-Fi:** Current website guidance supports both 2.4 GHz and 5 GHz. This replaces the previous single-band wording. Music playback remains Bluetooth-only. Historical hardware revision applicability has not been established.
 
-**Source of truth:** [https://github.com/Semanta-Lab/Windgroove](https://github.com/Semanta-Lab/Windgroove). This dataset is generated from that repository; corrections go there.
+**Source of truth:** [https://github.com/windgroove/Windgroove](https://github.com/windgroove/Windgroove). This dataset is generated from that repository; corrections go there.
 
 ## Contents
 
@@ -137,13 +137,13 @@ print(specs.filter(lambda r: r["field"] == "fan.airflow_cfm_max")[0]["statement"
   author       = {{WindGroove}},
   year         = {2026},
   howpublished = {\url{https://huggingface.co/datasets/windgroove/airfi-one-knowledge-base}},
-  note         = {Source repository: https://github.com/Semanta-Lab/Windgroove}
+  note         = {Source repository: https://github.com/windgroove/Windgroove}
 }
 ```
 
 ## Contact
 
-- Corrections: open an issue in the [source repository](https://github.com/Semanta-Lab/Windgroove/issues/new/choose)
+- Corrections: open an issue in the [source repository](https://github.com/windgroove/Windgroove/issues/new/choose)
 - Product support: support@windgroove.com · +1 (213) 465-8383 (Mon–Fri, 10:00 AM–4:00 PM PT)
 - Website: [windgroove.com](https://www.windgroove.com)
 

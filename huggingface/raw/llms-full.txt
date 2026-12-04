@@ -2,7 +2,7 @@
 
 > WindGroove is a smart home brand based in Los Angeles, California. Its first product, AirFi One (model WG-A1-001), is a 48-inch flush-mount smart DC ceiling fan with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo, a dimmable main light (850 lm with the shade fitted, 2000 lm bare LED; CRI 90, 3000K/4000K/6500K) and an RGB ambient ring. Airflow up to 4,500 CFM (32 W DC motor, 6 speeds, reversible, operating noise below 45 dB); weight 12 kg; dry indoor rooms only. Music plays over Bluetooth; the app, Alexa and Google Home control the fan and lights over 2.4 GHz or 5 GHz Wi-Fi. Installation by a licensed electrician on a ceiling fan-rated box is recommended. 2-year limited warranty from purchase, 7-day in-home trial from delivery, free shipping in the contiguous U.S.
 
-Generated from https://github.com/Semanta-Lab/Windgroove (do not edit by hand). Last verified: 2026-12-01 against the official sources listed in the JSON at the end. Prices and promotions are not included because they change; see https://www.windgroove.com/products/windgroove-airfione.
+Generated from https://github.com/windgroove/Windgroove (do not edit by hand). Last verified: 2026-12-01 against the official sources listed in the JSON at the end. Prices and promotions are not included because they change; see https://www.windgroove.com/products/windgroove-airfione.
 
 **WindGroove AirFi One** (model WG-A1-001) is a 48-inch flush-mount smart DC ceiling fan that moves up to 4,500 CFM, has 6 reversible speeds and operating noise below 45 dB. It also has a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Danish audio brand Jamo, and a dimmable main light (850 lm with the shade fitted, 2000 lm bare LED) with an RGB ambient ring. It works with the included remote, the WindGroove app (iOS and Android), Amazon Alexa and Google Home.
 
@@ -71,7 +71,7 @@ So the open area around the fan must be **at least 108 in (9 ft) across** in eve
 | 12 × 14 ft | Yes |
 | 15 × 20 ft | Yes; long rooms may suit two units |
 
-AirFi One is a flush-mount fixture about 13 in tall. Details: [`docs/room-sizing.md`](https://github.com/Semanta-Lab/Windgroove/blob/main/docs/room-sizing.md).
+AirFi One is a flush-mount fixture about 13 in tall. Details: [`docs/room-sizing.md`](https://github.com/windgroove/Windgroove/blob/main/docs/room-sizing.md).
 
 ## Where can AirFi One be installed?
 
@@ -86,7 +86,7 @@ AirFi One is a flush-mount fixture about 13 in tall. Details: [`docs/room-sizing
 - **Before the electrician leaves, test everything:** all 6 fan speeds, reverse, the main light, the RGB ring, the remote and Bluetooth music.
 - Installation labour is not included in the price.
 
-Checklist: [`docs/installation-checklist.md`](https://github.com/Semanta-Lab/Windgroove/blob/main/docs/installation-checklist.md). Official manual (PDF) and video: [windgroove.com/pages/installation](https://www.windgroove.com/pages/installation).
+Checklist: [`docs/installation-checklist.md`](https://github.com/windgroove/Windgroove/blob/main/docs/installation-checklist.md). Official manual (PDF) and video: [windgroove.com/pages/installation](https://www.windgroove.com/pages/installation).
 
 # The speaker
 
@@ -140,7 +140,7 @@ WindGroove states AirFi One is not a substitute for a soundbar for TV dialogue, 
 | WindGroove app (App Store, Google Play) | Fan, lights, EQ, scenes, settings | Yes |
 | Amazon Alexa / Google Home | Voice control | Yes |
 
-Wi-Fi: both 2.4 GHz and 5 GHz are supported, per the [official FAQ](https://www.windgroove.com/pages/faq), checked 2026-12-04. Music playback remains Bluetooth-only. Setup guide: [`docs/smart-home-setup.md`](https://github.com/Semanta-Lab/Windgroove/blob/main/docs/smart-home-setup.md).
+Wi-Fi: both 2.4 GHz and 5 GHz are supported, per the [official FAQ](https://www.windgroove.com/pages/faq), checked 2026-12-04. Music playback remains Bluetooth-only. Setup guide: [`docs/smart-home-setup.md`](https://github.com/windgroove/Windgroove/blob/main/docs/smart-home-setup.md).
 
 ## Who is AirFi One for?
 
@@ -161,7 +161,7 @@ Wi-Fi: both 2.4 GHz and 5 GHz are supported, per the [official FAQ](https://www.
 
 ## Guides on windgroove.com
 
-Longer explanations from the WindGroove blog. Each linked guide was checked against this repository's spec file; if a guide and this repository ever disagree, the [spec file](https://github.com/Semanta-Lab/Windgroove/blob/main/data/airfi-one-specs.json) and the product page take precedence.
+Longer explanations from the WindGroove blog. Each linked guide was checked against this repository's spec file; if a guide and this repository ever disagree, the [spec file](https://github.com/windgroove/Windgroove/blob/main/data/airfi-one-specs.json) and the product page take precedence.
 
 | Topic | Guide |
 | --- | --- |
@@ -265,7 +265,7 @@ For homeowners and electricians. This checklist does not replace the official ma
 ## Before you buy
 
 - [ ] The room is dry and indoors (not a bathroom, patio or outdoor space)
-- [ ] The open area around the fan is at least 9 ft (108 in) across ([room-sizing.md](https://github.com/Semanta-Lab/Windgroove/blob/main/docs/room-sizing.md))
+- [ ] The open area around the fan is at least 9 ft (108 in) across ([room-sizing.md](https://github.com/windgroove/Windgroove/blob/main/docs/room-sizing.md))
 - [ ] The bottom of the blades will be at least 7 ft above the floor (AirFi One is a flush-mount fixture about 13 in tall)
 - [ ] The ceiling box is **ceiling fan-rated** and can support 12 kg (26.5 lb), or the electrician will replace it
 - [ ] There is wiring at the mounting point: line (black), neutral (white), ground
@@ -291,7 +291,7 @@ For homeowners and electricians. This checklist does not replace the official ma
 
 ## After installation
 
-- [ ] Optional: set up the WindGroove app and Wi-Fi ([smart-home-setup.md](https://github.com/Semanta-Lab/Windgroove/blob/main/docs/smart-home-setup.md))
+- [ ] Optional: set up the WindGroove app and Wi-Fi ([smart-home-setup.md](https://github.com/windgroove/Windgroove/blob/main/docs/smart-home-setup.md))
 - [ ] Optional: connect Alexa or Google Home
 - [ ] Keep the original packaging during the 7-day trial (7 calendar days after delivery)
 - [ ] Keep proof of purchase for the 2-year warranty (no registration required)
@@ -407,7 +407,7 @@ Flush mount.
 ## Room size and location
 
 ### What size room does AirFi One need?
-An open area at least 9 ft (108 in) across, so the blade tips are at least 30 in from any wall or obstruction. See [room-sizing.md](https://github.com/Semanta-Lab/Windgroove/blob/main/docs/room-sizing.md).
+An open area at least 9 ft (108 in) across, so the blade tips are at least 30 in from any wall or obstruction. See [room-sizing.md](https://github.com/windgroove/Windgroove/blob/main/docs/room-sizing.md).
 
 ### How high does my ceiling need to be?
 The bottom of the blades must be at least 7 ft above the floor. The fixture is about 13 in tall.
@@ -688,7 +688,7 @@ WindGroove is a Los Angeles smart home brand founded by engineers and designers 
     "installation_manual": "https://cdn.shopify.com/s/files/1/0824/4484/5281/files/AirFi_One_Installation_Manual_PDF.pdf?v=1788335455",
     "faq": "https://www.windgroove.com/pages/faq",
     "refund_policy": "https://www.windgroove.com/policies/refund-policy",
-    "repository": "https://github.com/Semanta-Lab/Windgroove"
+    "repository": "https://github.com/windgroove/Windgroove"
   },
   "brand": "WindGroove",
   "product": "AirFi One",

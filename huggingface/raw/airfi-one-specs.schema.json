@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/Semanta-Lab/Windgroove/main/data/airfi-one-specs.schema.json",
+  "$id": "https://raw.githubusercontent.com/windgroove/Windgroove/main/data/airfi-one-specs.schema.json",
   "title": "WindGroove AirFi One specifications",
   "description": "Schema for data/airfi-one-specs.json. A null value means WindGroove has not published the figure, or official sources disagree.",
   "type": "object",
