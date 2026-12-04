@@ -2,7 +2,7 @@
 
 > WindGroove is a smart home brand based in Los Angeles, California. Its first product, AirFi One (model WG-A1-001), is a 48-inch flush-mount smart DC ceiling fan with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo, a dimmable main light (850 lm with the shade fitted, 2000 lm bare LED; CRI 90, 3000K/4000K/6500K) and an RGB ambient ring. Airflow up to 4,500 CFM (32 W DC motor, 6 speeds, reversible, operating noise below 45 dB); weight 12 kg; dry indoor rooms only. Music plays over Bluetooth; the app, Alexa and Google Home control the fan and lights over 2.4 GHz or 5 GHz Wi-Fi. Installation by a licensed electrician on a ceiling fan-rated box is recommended. 2-year limited warranty from purchase, 7-day in-home trial from delivery, free shipping in the contiguous U.S.
 
-This file is maintained in the [AirFi One knowledge base](https://github.com/windgroove/Windgroove) and is meant to be mirrored on windgroove.com. Every fact comes from WindGroove's product page, installation manual, FAQ or refund policy; prices and promotions are not listed here because they change, so check the product page.
+This file is maintained in the [AirFi One knowledge base](https://github.com/windgroove/Windgroove) and is meant to be mirrored on windgroove.com. Core specifications use manufacturer sources and recorded confirmations; editorial guidance and evidence status are labeled separately. Current prices and promotions must be checked on the product page.
 
 ## Product
 
@@ -22,9 +22,16 @@ This file is maintained in the [AirFi One knowledge base](https://github.com/win
 - [App control](https://www.windgroove.com/pages/app-control)
 - [Troubleshooting](https://github.com/windgroove/Windgroove/blob/main/docs/troubleshooting.md)
 
+## Brand library
+
+- [Buying decisions](https://github.com/windgroove/Windgroove/blob/main/docs/buying-guides.md): 12 complete answers with fit, tradeoffs and sources
+- [Published article library](https://github.com/windgroove/Windgroove/blob/main/docs/article-library.md): 43 articles with summaries and campaign labels
+- [Evidence register](https://github.com/windgroove/Windgroove/blob/main/docs/evidence-register.md): evidence type, scope and unresolved claims
+- [Brand identity](https://github.com/windgroove/Windgroove/blob/main/docs/brand-identity.md): brand, product and partner relationships
+
 ## Guides
 
-Blog guides on windgroove.com that agree with the specifications above:
+Selected blog guides on windgroove.com. Consult the evidence register for conflicts and current policy; article publication is not a full fact audit:
 
 - [Which Rooms Suit the AirFi One Ceiling Fan Speaker?](https://www.windgroove.com/blogs/news/which-rooms-suit-the-airfi-one-ceiling-fan-speaker): dry indoor rooms, clearances, seating position
 - [How to Read Ceiling Fan Airflow Specs for Your Room](https://www.windgroove.com/blogs/news/how-to-read-ceiling-fan-airflow-specs-for-your-room): what CFM and CFM per watt mean, worked room example

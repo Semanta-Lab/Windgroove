@@ -47,7 +47,11 @@ for row in rows:
   continue # derived catalog fields retain their existing representation
  assert json.loads(row['value_json'])==current, 'Update export value and statement: '+row['field']
 write_rows('specs',rows)
-for row in (docs:=read_rows('documents')):
+docs=read_rows('documents')
+for name in ['brand-identity','buying-guides','article-library','evidence-register']:
+ if not any(d['id']==name for d in docs):
+  docs.append(dict(id=name,title=kb.read('docs/'+name+'.md').splitlines()[0].lstrip('# '),url=kb.BLOB_URL+'/docs/'+name+'.md',text='',words=0,last_verified=None,last_updated=DATE,verification_status='mixed_record_level_evidence',evidence_type='manufacturer_sources_and_editorial_synthesis'))
+for row in docs:
  path=row['url'].split('/blob/main/')[-1]
  text=kb.absolutize(kb.read(path),str(Path(path).parent))
  if row['text']!=text: row['last_updated']=DATE
@@ -55,7 +59,12 @@ for row in (docs:=read_rows('documents')):
  provenance(row)
  row['verification_note']='Document contains mixed verification dates; see record-level evidence and source-verification.json. last_updated is not a full fact audit.'
 write_rows('documents',docs)
+write_rows('documents',docs)
+import brand_library
+for name in brand_library.NAMES:
+ shutil.copyfile(ROOT/'data'/f'{name}.jsonl',OUT/'data'/f'{name}.jsonl')
 (OUT/'raw').mkdir(exist_ok=True)
+(OUT/'raw'/'brand-library.md').write_text('\n\n'.join(brand_library.render().values()))
 for src in ['data/airfi-one-specs.json','data/airfi-one-specs.schema.json','llms-full.txt','data/source-verification.json']:
  shutil.copyfile(ROOT/src,OUT/'raw'/Path(src).name)
 print('Exported',len(faq),'FAQ,',len(rows),'specs,',len(docs),'documents')

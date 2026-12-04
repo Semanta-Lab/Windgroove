@@ -19,4 +19,6 @@ jobs:
           python-version: "3.12"
       - run: python -m pip install --quiet jsonschema pyyaml
       - name: Check the knowledge base
-        run: python scripts/kb.py check --strict
+        run: |
+          python scripts/kb.py check --strict
+          python scripts/brand_library.py --check

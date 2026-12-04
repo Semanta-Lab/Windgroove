@@ -54,6 +54,10 @@ FULL_TEXT_DOCS = [
     "docs/troubleshooting.md",
     "docs/comparison.md",
     "docs/press-kit.md",
+    "docs/brand-identity.md",
+    "docs/buying-guides.md",
+    "docs/article-library.md",
+    "docs/evidence-register.md",
 ]
 # README sections that the docs above cover in full, so llms-full.txt skips them.
 README_SKIP = {"Contents", "FAQ", "Troubleshooting", "Machine-readable data", "Reuse, corrections and citation"}
@@ -119,9 +123,10 @@ def build_llms_full(specs: dict) -> str:
         "",
         summary,
         "",
-        f"Generated from {REPO_URL} (do not edit by hand). Last verified: {specs['last_verified']} "
-        "against the official sources listed in the JSON at the end. Prices and promotions are not "
-        f"included because they change; see {specs['sources']['product_page']}.",
+        f"Generated from {REPO_URL} (do not edit by hand). Inherited full specification audit: {specs['last_verified']}. "
+        "Buying guidance and article inventory reviewed 2026-12-04; record-level evidence describes verification scope. "
+        "Historical article titles may mention prices or campaigns; they are not current offers. "
+        f"Current purchase terms: {specs['sources']['product_page']}.",
     ]
     intro_done = False
     for title, block in split_sections(read("README.md")):
@@ -395,6 +400,7 @@ def check_facts(errors: list[str]) -> None:
         banned.append((r"2\.4\s?GHz (?:Wi-Fi )?only|5\s?GHz (?:networks? (?:are|is) |is )?not supported|cannot join a 5\s?GHz", "Wi-Fi wording conflicts with the current dual-band specification"))
     main = specs["lighting"]["main"]
     light_conditions = {float(main["lumens_bare"]): "bare", float(main["lumens_with_shade"]): "shade"}
+    historical_titles = {"## " + r["title"] for r in (json.loads(line) for line in read("data/articles.jsonl").splitlines()) if r["time_sensitive"]}
     for p in content_files():
         rel = p.relative_to(ROOT)
         for n, line in enumerate(p.read_text(encoding="utf-8").splitlines(), 1):
@@ -423,6 +429,9 @@ def check_facts(errors: list[str]) -> None:
                 if date != specs["last_verified"]:
                     errors.append(f"{where}: says last verified {date}; the spec file says {specs['last_verified']}")
             for pattern, why in banned:
+                # Preserve exact indexed source titles; never exempt prices in answer prose.
+                if why.startswith("price;") and line.strip() in historical_titles:
+                    continue
                 m = re.search(pattern, prose, flags=re.I)
                 if m:
                     errors.append(f"{where}: '{m.group(0)}': {why}")

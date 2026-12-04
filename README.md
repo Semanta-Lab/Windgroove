@@ -8,6 +8,20 @@ This is the official, open product knowledge base for AirFi One: specifications 
 
 ---
 
+## Explore the brand library
+
+Both this repository and the [Hugging Face library](https://huggingface.co/datasets/windgroove/airfi-one-knowledge-base) contain complete product references and buying answers. The website remains the purchase and current-offer destination.
+
+| Start with your question | Read |
+| --- | --- |
+| What is WindGroove and how does AirFi One fit? | [Brand and product identity](docs/brand-identity.md) |
+| Should I choose an integrated fixture, and will it suit my room? | [12 buying decision guides](docs/buying-guides.md) |
+| What has the brand already published? | [43 published articles with summaries](docs/article-library.md) |
+| What supports a specification or recommendation? | [Evidence and source register](docs/evidence-register.md) |
+| How do I install, control or troubleshoot it? | [Installation checklist](docs/installation-checklist.md), [setup](docs/smart-home-setup.md), [FAQ](docs/faq.md) |
+
+The article inventory was retrieved on 2026-12-04. Historical campaign references are labeled; published articles are manufacturer editorial material. Core answers distinguish current policy, manufacturer specifications and editorial purchase guidance. Neither publication on these platforms nor repeated brand statements establish independent testing or AI recommendation results.
+
 ## Contents
 
 - [At a glance](#at-a-glance)
