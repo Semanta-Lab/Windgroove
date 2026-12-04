@@ -28,7 +28,7 @@ Pair your device with AirFi One in your Bluetooth settings, then play from any a
 1. Download the **WindGroove** app from the App Store or Google Play, then sign in or register.
 2. Wait until AirFi One's Wi-Fi icon stays solid.
 3. In the app, tap **Add device**, then press and hold the main power button until the setup prompt appears.
-4. Finish setup in the app. AirFi One supports **2.4 GHz and 5 GHz** Wi-Fi.
+4. Finish setup in the app. Connect AirFi One to a **2.4 GHz** Wi-Fi network; 5 GHz networks are not supported.
 
 In the app you can control the fan and lights, open audio controls from the music-note button, choose EQ presets and save scenes.
 
@@ -42,6 +42,7 @@ Add each unit in the app. Multiple units can play the same music in sync.
 
 ## Further reading
 
+- [AirFi One Remote Control and iPhone App: A Visual Guide](https://www.windgroove.com/blogs/news/airfi-one-remote-control-and-iphone-app-a-visual-guide)
 - [Equalizer Settings for Music: How to Choose the Right Sound](https://www.windgroove.com/blogs/news/equalizer-settings-for-music-how-to-choose-the-right-sound)
 - [RGB Lighting Ideas for AirFi One: Steady Color and Music Sync](https://www.windgroove.com/blogs/news/rgb-lighting-ideas-for-airfi-one-steady-color-and-music-sync)
 - [Ceiling Fan Direction in Winter: How to Use AirFi One Year-Round](https://www.windgroove.com/blogs/news/ceiling-fan-direction-in-winter-how-to-use-airfi-one-year-round)

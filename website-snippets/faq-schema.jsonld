@@ -7,7 +7,7 @@
       "name": "What is WindGroove AirFi One?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A 48-inch flush-mount smart DC ceiling fan (up to 4,500 CFM, 6 reversible speeds, as quiet as 45 dB) with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo, a 2000-lumen dimmable main light and an RGB ambient ring."
+        "text": "A 48-inch flush-mount smart DC ceiling fan (up to 4,500 CFM, 6 reversible speeds, operating noise below 45 dB) with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo, a dimmable main light (850 lm with the shade fitted, 2000 lm bare LED) and an RGB ambient ring."
       }
     },
     {
@@ -87,7 +87,7 @@
       "name": "How quiet is the fan?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As low as 45 dB."
+        "text": "Operating noise is below 45 dB."
       }
     },
     {
@@ -239,7 +239,7 @@
       "name": "How bright is the light?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The main light is 2000 lumens with CRI 90, from a 15 W LED."
+        "text": "With the shade fitted, the main light gives 850 lumens. The bare 15 W LED is rated at 2000 lumens; the shade blocks part of the light. CRI 90."
       }
     },
     {
@@ -303,7 +303,7 @@
       "name": "Does AirFi One work with 5 GHz Wi-Fi?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. It has a dual-band 2.4 GHz / 5 GHz module and can join either band."
+        "text": "No. AirFi One connects to 2.4 GHz Wi-Fi only. Use a 2.4 GHz network when you set it up in the WindGroove app."
       }
     },
     {

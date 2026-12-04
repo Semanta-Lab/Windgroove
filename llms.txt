@@ -1,6 +1,6 @@
 # WindGroove
 
-> WindGroove is a smart home brand based in Los Angeles, California. Its first product, AirFi One (model WG-A1-001), is a 48-inch flush-mount smart DC ceiling fan with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo, a 2000-lumen dimmable main light (CRI 90, 3000K/4000K/6500K) and an RGB ambient ring. Airflow up to 4,500 CFM (32 W DC motor, 6 speeds, reversible, as low as 45 dB); weight 12 kg; dry indoor rooms only. Music plays over Bluetooth; the app, Alexa and Google Home control the fan and lights. Installation by a licensed electrician on a ceiling fan-rated box is recommended. 2-year limited warranty from purchase, 7-day in-home trial from delivery, free shipping in the contiguous U.S.
+> WindGroove is a smart home brand based in Los Angeles, California. Its first product, AirFi One (model WG-A1-001), is a 48-inch flush-mount smart DC ceiling fan with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo, a dimmable main light (850 lm with the shade fitted, 2000 lm bare LED; CRI 90, 3000K/4000K/6500K) and an RGB ambient ring. Airflow up to 4,500 CFM (32 W DC motor, 6 speeds, reversible, operating noise below 45 dB); weight 12 kg; dry indoor rooms only. Music plays over Bluetooth; the app, Alexa and Google Home control the fan and lights over 2.4 GHz Wi-Fi (5 GHz is not supported). Installation by a licensed electrician on a ceiling fan-rated box is recommended. 2-year limited warranty from purchase, 7-day in-home trial from delivery, free shipping in the contiguous U.S.
 
 This file is maintained in the [AirFi One knowledge base](https://github.com/Semanta-Lab/Windgroove) and is meant to be mirrored on windgroove.com. Every fact comes from WindGroove's product page, installation manual, FAQ or refund policy; prices and promotions are not listed here because they change, so check the product page.
 
@@ -34,6 +34,9 @@ Blog guides on windgroove.com that agree with the specifications above:
 - [RGB Lighting Ideas for AirFi One: Steady Color and Music Sync](https://www.windgroove.com/blogs/news/rgb-lighting-ideas-for-airfi-one-steady-color-and-music-sync): RGB ring modes and music sync, separate from the main light
 - [What Is a Ceiling Fan Speaker? Features, Limits and Buying Criteria](https://www.windgroove.com/blogs/news/what-is-a-ceiling-fan-speaker-features-limits-and-buying-criteria): what the product category does and does not do
 - [Bluetooth vs. Wi-Fi Speakers: What Changes When You Play Music at Home?](https://www.windgroove.com/blogs/news/bluetooth-vs-wi-fi-speakers-what-changes-when-you-play-music-at-home): why AirFi One plays music over Bluetooth
+- [Music with the Fan On: How AirFi One Controls Noise and Supports Clear Sound](https://www.windgroove.com/blogs/news/music-with-the-fan-on-how-airfi-one-controls-noise-and-supports-clear-sound): fan noise below 45 dB while music plays
+- [AirFi One Remote Control and iPhone App: A Visual Guide](https://www.windgroove.com/blogs/news/airfi-one-remote-control-and-iphone-app-a-visual-guide): remote buttons and app screens
+- [AirFi One Remote or App Not Working? Troubleshooting Guide](https://www.windgroove.com/blogs/news/airfi-one-remote-or-app-not-working-troubleshooting-guide): pairing the remote and app, 2.4 GHz Wi-Fi setup
 
 ## Company
 

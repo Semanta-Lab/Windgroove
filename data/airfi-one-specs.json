@@ -1,7 +1,15 @@
 {
   "$schema": "./airfi-one-specs.schema.json",
-  "schema_version": "1.2",
+  "schema_version": "2.0",
   "last_verified": "2026-12-01",
+  "confirmations": [
+    {
+      "received": "2026-12-04",
+      "from": "WindGroove product team, written answers",
+      "covers": ["control.wifi.bands_ghz", "fan.noise_db_max", "lighting.main.lumens_bare", "lighting.main.lumens_with_shade", "audio.frequency_response"],
+      "note": "Supersedes older wording on windgroove.com for these fields until the website is updated"
+    }
+  ],
   "sources": {
     "product_page": "https://www.windgroove.com/products/windgroove-airfione",
     "installation_manual": "https://cdn.shopify.com/s/files/1/0824/4484/5281/files/AirFi_One_Installation_Manual_PDF.pdf?v=1788335455",
@@ -13,7 +21,7 @@
   "product": "AirFi One",
   "model": "WG-A1-001",
   "category": ["ceiling fan", "smart ceiling fan", "ceiling fan with speaker"],
-  "description": "48-inch flush-mount smart DC ceiling fan (up to 4,500 CFM, 6 reversible speeds, as quiet as 45 dB) with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo and a 2000-lumen light with an RGB ambient ring.",
+  "description": "48-inch flush-mount smart DC ceiling fan (up to 4,500 CFM, 6 reversible speeds, operating noise below 45 dB) with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo, a dimmable main light (850 lm with the shade fitted, 2000 lm bare LED) and an RGB ambient ring.",
   "fan": {
     "diameter_in": 48,
     "diameter_mm": 1219,
@@ -29,7 +37,7 @@
     "speeds": 6,
     "timer": true,
     "airflow_cfm_max": 4500,
-    "noise_db_min": 45,
+    "noise_db_max": 45,
     "rated_input": "100-240 V~, 50/60 Hz",
     "wiring": ["black (line)", "white (neutral)", "ground"],
     "location": "dry indoor"
@@ -51,7 +59,7 @@
     "wifi_streaming": false
   },
   "lighting": {
-    "main": { "lumens": 2000, "cri": 90, "cct_k": [3000, 4000, 6500], "dimming_percent": [10, 100], "power_w": 15 },
+    "main": { "lumens_bare": 2000, "lumens_with_shade": 850, "cri": 90, "cct_k": [3000, 4000, 6500], "dimming_percent": [10, 100], "power_w": 15 },
     "ambient": { "type": "RGB", "led_count": 300, "preset_modes": 6, "music_sync": true, "memory": true, "power_w": null },
     "independent_control": true
   },
@@ -59,7 +67,7 @@
     "remote": { "included": true, "battery": "coin cell", "functions": ["fan", "timer", "lights", "music playback"] },
     "app": { "name": "WindGroove", "platforms": ["iOS (App Store)", "Android (Google Play)"], "streams_music": false },
     "voice": ["Amazon Alexa", "Google Home"],
-    "wifi": { "bands_ghz": [2.4, 5], "required": false }
+    "wifi": { "bands_ghz": [2.4], "required": false }
   },
   "installation": {
     "electrician": "licensed electrician recommended",

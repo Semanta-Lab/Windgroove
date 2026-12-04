@@ -16,6 +16,10 @@ Turn off power at the breaker before any electrical work. For anything not cover
 | Question | Answer |
 | --- | --- |
 | Music won't play from the app | The app does not stream music. Pair your device over Bluetooth and play from any music app |
-| Wi-Fi setup fails on 5 GHz | Either band works: AirFi One has a dual-band 2.4 / 5 GHz module. Check the Wi-Fi password and router |
+| Wi-Fi setup fails | AirFi One supports 2.4 GHz Wi-Fi only. Choose a 2.4 GHz network (5 GHz is not supported), check the Wi-Fi password, then run setup again |
 | Main light is off but the RGB ring is on | The two lights are controlled separately; turn on the main light |
-| Fan runs but I want it quieter | Lower the speed; the fan runs as quietly as 45 dB |
+| Fan runs but I want it quieter | Lower the speed; operating noise is below 45 dB |
+
+## Further reading
+
+- [AirFi One Remote or App Not Working? Troubleshooting Guide](https://www.windgroove.com/blogs/news/airfi-one-remote-or-app-not-working-troubleshooting-guide)

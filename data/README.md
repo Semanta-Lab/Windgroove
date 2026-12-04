@@ -27,10 +27,12 @@ https://raw.githubusercontent.com/Semanta-Lab/Windgroove/main/data/airfi-one-spe
 | --- | --- |
 | `fan` | Size, weight, mounting, blades, motor (`type`, `power_w`, `reversible`), speeds, airflow, noise, electrical input, wiring, location rating |
 | `audio` | Total and per-driver power, enclosure, frequency response, music sources, multi-unit sync |
-| `lighting` | Main light (lumens, CRI, colour temperatures, dimming range, power) and RGB ambient ring |
+| `lighting` | Main light (`lumens_with_shade` as installed, `lumens_bare` for the LED alone, CRI, colour temperatures, dimming range, power) and RGB ambient ring |
 | `control` | Remote, app, voice assistants, Wi-Fi bands |
 | `installation` | Electrician recommendation, outlet box, minimum clearances |
 | `warranty`, `trial`, `returns`, `shipping` | Policy terms from the refund policy and FAQ |
 | `company` | Contact details |
+
+`fan.noise_db_max` means operating noise is below this value. `control.wifi.bands_ghz` lists the bands units on sale support. `confirmations` records written answers from WindGroove that settle values where official sources disagreed, and which fields they cover.
 
 `fan.motor.power_w` is the motor's power as published on the product page. `fan.power_consumption_w` is the draw of the whole fixture (motor, lights and speaker together), which WindGroove has not published.

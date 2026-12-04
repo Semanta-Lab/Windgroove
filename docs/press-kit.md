@@ -13,9 +13,9 @@ WindGroove is a Los Angeles smart home brand founded by engineers and designers 
 | Category | Smart ceiling fan with built-in speaker |
 | Launch | Kickstarter, 2026; press announcement September 7, 2026 |
 | Model | WG-A1-001 |
-| Fan | 48 in flush mount, up to 4,500 CFM, DC motor, 6 speeds, reversible, as low as 45 dB, 12 kg |
+| Fan | 48 in flush mount, up to 4,500 CFM, DC motor, 6 speeds, reversible, operating noise below 45 dB, 12 kg |
 | Speaker | 80 W RMS, co-engineered with Jamo |
-| Light | 2000 lm main light (CRI 90) + RGB ambient ring |
+| Light | Main light 850 lm with the shade fitted (2000 lm bare LED), CRI 90 + RGB ambient ring |
 | Smart home | WindGroove app, Alexa, Google Home |
 | Warranty | 2-year limited |
 

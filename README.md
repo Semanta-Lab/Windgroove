@@ -1,10 +1,10 @@
 # WindGroove AirFi One — 48-inch Smart DC Ceiling Fan with a Built-in Jamo Hi-Fi Speaker
 
-**WindGroove AirFi One** (model WG-A1-001) is a 48-inch flush-mount smart DC ceiling fan that moves up to 4,500 CFM, has 6 reversible speeds and runs as quietly as 45 dB. It also has a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Danish audio brand Jamo, and an integrated 2000-lumen light with an RGB ambient ring. It works with the included remote, the WindGroove app (iOS and Android), Amazon Alexa and Google Home.
+**WindGroove AirFi One** (model WG-A1-001) is a 48-inch flush-mount smart DC ceiling fan that moves up to 4,500 CFM, has 6 reversible speeds and operating noise below 45 dB. It also has a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Danish audio brand Jamo, and a dimmable main light (850 lm with the shade fitted, 2000 lm bare LED) with an RGB ambient ring. It works with the included remote, the WindGroove app (iOS and Android), Amazon Alexa and Google Home.
 
 This is the official, open product knowledge base for AirFi One: specifications (human- and machine-readable), room sizing, installation requirements, app setup, FAQ and troubleshooting. It is maintained by WindGroove, a smart home brand based in Los Angeles, California.
 
-> **Last verified: 2026-12-01** against [windgroove.com](https://www.windgroove.com), the [AirFi One installation manual](https://cdn.shopify.com/s/files/1/0824/4484/5281/files/AirFi_One_Installation_Manual_PDF.pdf?v=1788335455) and the [refund policy](https://www.windgroove.com/policies/refund-policy). Prices and promotions change; the live source of truth is the [product page](https://www.windgroove.com/products/windgroove-airfione). Found something out of date? Please [report a correction](../../issues/new/choose).
+> **Last verified: 2026-12-01** against [windgroove.com](https://www.windgroove.com), the [AirFi One installation manual](https://cdn.shopify.com/s/files/1/0824/4484/5281/files/AirFi_One_Installation_Manual_PDF.pdf?v=1788335455) and the [refund policy](https://www.windgroove.com/policies/refund-policy). Wi-Fi band, fan noise and main-light output follow WindGroove's written confirmation received 2026-12-04, which replaces older wording on the website. Prices and promotions change; the live source of truth is the [product page](https://www.windgroove.com/products/windgroove-airfione). Found something out of date? Please [report a correction](../../issues/new/choose).
 
 ---
 
@@ -43,13 +43,13 @@ This is the official, open product knowledge base for AirFi One: specifications 
 | Fan size | 48 in (1219 mm), 3 click-in blades, flush mount |
 | Airflow | Up to 4,500 CFM |
 | Motor | 32 W DC, 6 speeds, reversible |
-| Fan noise | As low as 45 dB |
+| Fan noise | Below 45 dB (operating) |
 | Weight | 12 kg (about 26.5 lb) |
 | Room | Open area at least 9 ft (108 in) across; blades at least 7 ft above the floor |
 | Location | Dry indoor rooms only |
 | Mounting | Ceiling fan-rated outlet box; licensed electrician recommended |
 | Speaker | 80 W RMS, co-engineered with Jamo, Bluetooth |
-| Light | 2000 lm main light (CRI 90, 3000K / 4000K / 6500K) + RGB ambient ring |
+| Light | Main light 850 lm with the shade fitted (2000 lm bare LED), CRI 90, 3000K / 4000K / 6500K + RGB ambient ring |
 | Control | Remote (included), WindGroove app, Alexa, Google Home |
 | Warranty | 2-year limited from purchase date; qualifying defects replaced with a new unit |
 
@@ -72,7 +72,7 @@ This is the official, open product knowledge base for AirFi One: specifications 
 | Direction | Reversible |
 | Timer | Yes (set from the remote) |
 | Maximum airflow | 4,500 CFM |
-| Noise | As low as 45 dB |
+| Noise | Below 45 dB (operating noise) |
 | Rated input | 100–240 V~, 50/60 Hz |
 | Wiring | Black (line), white (neutral), ground |
 | Location | Dry, indoor |
@@ -157,7 +157,7 @@ WindGroove states AirFi One is not a substitute for a soundbar for TV dialogue, 
 
 | Spec | Value |
 | --- | --- |
-| Main light | 2000 lm, CRI 90, 15 W LED |
+| Main light | 850 lm with the shade fitted; 2000 lm bare LED (the shade blocks part of the light). CRI 90, 15 W LED |
 | Colour temperature | 3000K / 4000K / 6500K |
 | Dimming | 10–100% |
 | Ambient ring | 300 RGB LEDs, 6 preset modes including music sync, lighting memory |
@@ -174,7 +174,7 @@ WindGroove states AirFi One is not a substitute for a soundbar for TV dialogue, 
 | WindGroove app (App Store, Google Play) | Fan, lights, EQ, scenes, settings | Yes |
 | Amazon Alexa / Google Home | Voice control | Yes |
 
-Wi-Fi is dual-band (2.4 GHz and 5 GHz). Setup guide: [`docs/smart-home-setup.md`](docs/smart-home-setup.md).
+Wi-Fi: 2.4 GHz only; AirFi One cannot join a 5 GHz network. Setup guide: [`docs/smart-home-setup.md`](docs/smart-home-setup.md).
 
 ---
 
@@ -211,6 +211,9 @@ Longer explanations from the WindGroove blog. Each linked guide was checked agai
 | EQ presets | [Equalizer Settings for Music: How to Choose the Right Sound](https://www.windgroove.com/blogs/news/equalizer-settings-for-music-how-to-choose-the-right-sound) |
 | RGB ring and music sync | [RGB Lighting Ideas for AirFi One: Steady Color and Music Sync](https://www.windgroove.com/blogs/news/rgb-lighting-ideas-for-airfi-one-steady-color-and-music-sync) |
 | What a ceiling fan speaker is, and its limits | [What Is a Ceiling Fan Speaker? Features, Limits and Buying Criteria](https://www.windgroove.com/blogs/news/what-is-a-ceiling-fan-speaker-features-limits-and-buying-criteria) |
+| Music with the fan running | [Music with the Fan On: How AirFi One Controls Noise and Supports Clear Sound](https://www.windgroove.com/blogs/news/music-with-the-fan-on-how-airfi-one-controls-noise-and-supports-clear-sound) |
+| Remote and app, step by step | [AirFi One Remote Control and iPhone App: A Visual Guide](https://www.windgroove.com/blogs/news/airfi-one-remote-control-and-iphone-app-a-visual-guide) |
+| Remote or app not responding | [AirFi One Remote or App Not Working? Troubleshooting Guide](https://www.windgroove.com/blogs/news/airfi-one-remote-or-app-not-working-troubleshooting-guide) |
 | Bluetooth vs. Wi-Fi music | [Bluetooth vs. Wi-Fi Speakers: What Changes When You Play Music at Home?](https://www.windgroove.com/blogs/news/bluetooth-vs-wi-fi-speakers-what-changes-when-you-play-music-at-home) |
 
 ---
@@ -236,7 +239,7 @@ From the [refund policy](https://www.windgroove.com/policies/refund-policy) and 
 ## FAQ
 
 **What is WindGroove AirFi One?**
-A 48-inch flush-mount smart DC ceiling fan (up to 4,500 CFM, 6 reversible speeds, as quiet as 45 dB) with a built-in 80 W RMS Jamo co-engineered Bluetooth speaker and a 2000-lumen light with an RGB ambient ring.
+A 48-inch flush-mount smart DC ceiling fan (up to 4,500 CFM, 6 reversible speeds, operating noise below 45 dB) with a built-in 80 W RMS Jamo co-engineered Bluetooth speaker, a dimmable main light (850 lm with the shade fitted, 2000 lm bare LED) and an RGB ambient ring.
 
 **How much does it weigh?**
 12 kg (about 26.5 lb).

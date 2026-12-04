@@ -3,7 +3,7 @@
   "@type": "Product",
   "@id": "https://www.windgroove.com/products/windgroove-airfione#product",
   "name": "WindGroove AirFi One",
-  "description": "48-inch flush-mount smart DC ceiling fan (up to 4,500 CFM, 6 reversible speeds, as quiet as 45 dB) with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo and a 2000-lumen light with an RGB ambient ring.",
+  "description": "48-inch flush-mount smart DC ceiling fan (up to 4,500 CFM, 6 reversible speeds, operating noise below 45 dB) with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo, a dimmable main light (850 lm with the shade fitted, 2000 lm bare LED) and an RGB ambient ring.",
   "url": "https://www.windgroove.com/products/windgroove-airfione",
   "category": "Ceiling Fans",
   "brand": {
@@ -74,7 +74,7 @@
     },
     {
       "@type": "PropertyValue",
-      "name": "Minimum fan noise",
+      "name": "Maximum operating noise (below)",
       "value": 45,
       "unitCode": "2N"
     },
@@ -117,7 +117,13 @@
     },
     {
       "@type": "PropertyValue",
-      "name": "Main light output",
+      "name": "Main light output with shade fitted",
+      "value": 850,
+      "unitCode": "LUM"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Main light output, bare LED",
       "value": 2000,
       "unitCode": "LUM"
     },
@@ -155,7 +161,7 @@
     {
       "@type": "PropertyValue",
       "name": "Wi-Fi bands (GHz)",
-      "value": "2.4, 5"
+      "value": "2.4"
     },
     {
       "@type": "PropertyValue",

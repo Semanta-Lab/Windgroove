@@ -160,7 +160,7 @@ def build_product_jsonld(specs: dict) -> str:
         prop("Fan speeds", fan["speeds"]),
         prop("Reversible", fan["motor"]["reversible"]),
         prop("Maximum airflow (CFM)", fan["airflow_cfm_max"]),
-        prop("Minimum fan noise", fan["noise_db_min"], "2N"),
+        prop("Maximum operating noise (below)", fan["noise_db_max"], "2N"),
         prop("Rated input", fan["rated_input"]),
         prop("Location rating", fan["location"]),
         prop("Speaker output (RMS)", audio["total_output_w_rms"], "WTT"),
@@ -168,7 +168,8 @@ def build_product_jsonld(specs: dict) -> str:
         prop("Frequency response", f"{fr['low_hz']} Hz – {fr['high_hz'] // 1000} kHz ({fr['tolerance_db']} dB, {fr['condition']})"),
         prop("Music source", ", ".join(audio["music_source"])),
         prop("Wi-Fi music streaming", audio["wifi_streaming"]),
-        prop("Main light output", light["main"]["lumens"], "LUM"),
+        prop("Main light output with shade fitted", light["main"]["lumens_with_shade"], "LUM"),
+        prop("Main light output, bare LED", light["main"]["lumens_bare"], "LUM"),
         prop("Main light power", light["main"]["power_w"], "WTT"),
         prop("Colour rendering index (CRI)", light["main"]["cri"]),
         prop("Colour temperatures (K)", ", ".join(str(k) for k in light["main"]["cct_k"])),
@@ -363,9 +364,9 @@ def fact_rules(specs: dict) -> list[tuple[str, str, set]]:
     driver_watts = {d.get("power_w_rms", d.get("power_w_rms_each")) for d in audio["drivers"]}
     return [
         ("airflow in CFM", r"([\d,]+)\s*CFM", {fan["airflow_cfm_max"]}),
-        ("fan noise in dB", r"(?<![\d−-])(\d+)\s*dB\b", {fan["noise_db_min"]}),
+        ("fan noise in dB", r"(?<![\d−-])(\d+)\s*dB\b", {fan["noise_db_max"]}),
         ("speaker power in W RMS", r"(\d+)\s*W RMS", {audio["total_output_w_rms"]} | driver_watts),
-        ("light output in lumens", r"([\d,]+)[\s-]*(?:lm\b|lumens?\b)", {main["lumens"]}),
+        ("light output in lumens", r"([\d,]+)[\s-]*(?:lm\b|lumens?\b)", {main["lumens_bare"], main["lumens_with_shade"]}),
         ("CRI", r"CRI\s*(\d+)", {main["cri"]}),
         ("colour temperature in K", r"\b(\d{4})\s?K\b", set(main["cct_k"])),
         ("weight in kg", r"([\d.]+)\s*kg\b", {fan["weight_kg"]}),
@@ -388,7 +389,11 @@ def check_facts(errors: list[str]) -> None:
          "marketing superlative; this repository states verifiable facts only"),
         (r"\$\s?\d", "price; prices change, link to the product page instead"),
         (r"WINDGROOVE_ORG|\bTODO\b|\bTBD\b|lorem ipsum", "placeholder text"),
+        (r"as (?:low|quiet|quietly) as \d+\s*dB", "noise is stated as 'below 45 dB' (WindGroove confirmation, 2026-12-04)"),
+        (r"dual[- ]band|5\s?GHz (?:and|or|/) 2\.4|2\.4\s?(?:GHz)?\s?(?:and|or|/) 5\s?GHz", "units on sale support 2.4 GHz Wi-Fi only"),
     ]
+    main = specs["lighting"]["main"]
+    light_conditions = {float(main["lumens_bare"]): "bare", float(main["lumens_with_shade"]): "shade"}
     for p in content_files():
         rel = p.relative_to(ROOT)
         for n, line in enumerate(p.read_text(encoding="utf-8").splitlines(), 1):
@@ -399,6 +404,11 @@ def check_facts(errors: list[str]) -> None:
                     if number(found) not in {float(a) for a in allowed}:
                         ok = ", ".join(str(a) for a in sorted(allowed))
                         errors.append(f"{where}: {what} is {found} here but {ok} in the spec file")
+            for found in re.findall(r"([\d,]+)[\s-]*(?:lm\b|lumens?\b)", prose, flags=re.I):
+                word = light_conditions.get(number(found))
+                if word and word not in prose.lower():
+                    errors.append(f"{where}: {found} lm needs its condition on the same line ('{word}'): "
+                                  f"{main['lumens_with_shade']} lm with the shade fitted, {main['lumens_bare']} lm bare LED")
             for model in re.findall(r"\bWG-[A-Z0-9]+-\d+\b", prose):
                 if model != specs["model"]:
                     errors.append(f"{where}: model {model} is not {specs['model']}")

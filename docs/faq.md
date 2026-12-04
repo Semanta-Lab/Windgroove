@@ -2,14 +2,14 @@
 
 Questions are written the way people ask them in search engines and AI assistants. Each answer starts with the short answer.
 
-Last verified: 2026-12-01 against [windgroove.com](https://www.windgroove.com), the [installation manual](https://cdn.shopify.com/s/files/1/0824/4484/5281/files/AirFi_One_Installation_Manual_PDF.pdf?v=1788335455) and the [refund policy](https://www.windgroove.com/policies/refund-policy).
+Last verified: 2026-12-01 against [windgroove.com](https://www.windgroove.com), the [installation manual](https://cdn.shopify.com/s/files/1/0824/4484/5281/files/AirFi_One_Installation_Manual_PDF.pdf?v=1788335455) and the [refund policy](https://www.windgroove.com/policies/refund-policy). Wi-Fi band, fan noise and main-light output follow WindGroove's written confirmation received 2026-12-04, which replaces older wording on the website.
 
 ---
 
 ## About the product
 
 ### What is WindGroove AirFi One?
-A 48-inch flush-mount smart DC ceiling fan (up to 4,500 CFM, 6 reversible speeds, as quiet as 45 dB) with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo, a 2000-lumen dimmable main light and an RGB ambient ring.
+A 48-inch flush-mount smart DC ceiling fan (up to 4,500 CFM, 6 reversible speeds, operating noise below 45 dB) with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo, a dimmable main light (850 lm with the shade fitted, 2000 lm bare LED) and an RGB ambient ring.
 
 ### What is the model number?
 WG-A1-001.
@@ -43,7 +43,7 @@ Yes. The motor is reversible.
 Yes. Press and hold the fan power button on the remote to enter timer mode, then use the buttons to set the timer.
 
 ### How quiet is the fan?
-As low as 45 dB.
+Operating noise is below 45 dB.
 
 ### How do the blades attach?
 The 3 blades click into place without individual blade screws.
@@ -112,7 +112,7 @@ No. It is not a professionally installed whole-home audio system.
 ## Light and ambience
 
 ### How bright is the light?
-The main light is 2000 lumens with CRI 90, from a 15 W LED.
+With the shade fitted, the main light gives 850 lumens. The bare 15 W LED is rated at 2000 lumens; the shade blocks part of the light. CRI 90.
 
 ### Can I change the colour temperature?
 Yes: 3000K (warm), 4000K (neutral) and 6500K (cool daylight).
@@ -140,7 +140,7 @@ Device setup, fan and lighting control, EQ, scenes and settings. It does not str
 Yes. The WindGroove app is on the App Store and Google Play.
 
 ### Does AirFi One work with 5 GHz Wi-Fi?
-Yes. It has a dual-band 2.4 GHz / 5 GHz module and can join either band.
+No. AirFi One connects to 2.4 GHz Wi-Fi only. Use a 2.4 GHz network when you set it up in the WindGroove app.
 
 ### Does AirFi One work with Alexa and Google Home?
 Yes, after it is connected to Wi-Fi through the WindGroove app.

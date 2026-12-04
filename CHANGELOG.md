@@ -3,6 +3,10 @@
 Versions are tagged when product facts change. Each release attaches `data/airfi-one-specs.json` and `llms-full.txt`.
 
 ## Unreleased
+- **Breaking (schema 2.0):** `fan.noise_db_min` is now `fan.noise_db_max`; `lighting.main.lumens` is split into `lumens_bare` and `lumens_with_shade`; new `confirmations` field
+- Wi-Fi corrected to 2.4 GHz only, noise to "below 45 dB", and main light to 850 lm with the shade fitted (2000 lm bare LED), per WindGroove's written confirmation received 2026-12-04
+- Linked three more blog guides that now agree with the spec file (remote and app guide, remote and app troubleshooting, music with the fan on)
+- Checks now require a condition next to every light-output figure and reject "as low as … dB" and dual-band wording
 - Listed the WindGroove organization on Hugging Face in `Organization.sameAs`
 - Linked nine WindGroove blog guides that agree with the spec file, from README, room sizing, smart-home setup, comparisons and llms.txt
 - Added motor power (32 W) and main light power (15 W LED) from the product page, checked 2026-12-02
