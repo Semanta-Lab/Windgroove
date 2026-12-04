@@ -15,7 +15,8 @@
     "availableLanguage": "en"
   },
   "sameAs": [
-    "https://github.com/Semanta-Lab/Windgroove"
+    "https://github.com/Semanta-Lab/Windgroove",
+    "https://huggingface.co/windgroove"
   ],
   "address": {
     "@type": "PostalAddress",

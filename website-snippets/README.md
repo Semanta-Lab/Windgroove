@@ -13,7 +13,7 @@ These files are for the WindGroove storefront, not for this repository's own pag
 - **`.jsonld` files** are plain JSON-LD. Wrap the file contents in `<script type="application/ld+json">…</script>` in the page `<head>` or body.
 - **`product-schema.liquid`** already includes the `<script>` tag. A Shopify theme usually prints its own `Product` JSON-LD; replace that block or merge these properties into it rather than adding a second `Product` for the same page.
 - **`FAQPage`** markup must match questions and answers that are visible on the same page. Use only the entries that the page actually shows.
-- **`Organization.sameAs`** lists official profiles. Add WindGroove's other official profiles (for example Instagram or YouTube) there, and keep the link to this repository.
+- **`Organization.sameAs`** lists official profiles: this repository and the [WindGroove organization on Hugging Face](https://huggingface.co/windgroove). To add another official profile (for example Instagram or YouTube), add it to `OFFICIAL_PROFILES` in `scripts/kb.py` and run the build.
 - Do not add `aggregateRating` or `review` unless they are generated from real customer reviews shown on the page.
 
 After publishing, test the page with the [Rich Results Test](https://search.google.com/test/rich-results) and the [Schema Markup Validator](https://validator.schema.org/).

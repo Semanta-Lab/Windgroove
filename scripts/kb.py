@@ -36,6 +36,11 @@ REPO_URL = f"https://github.com/{REPO_SLUG}"
 BLOB_URL = f"{REPO_URL}/blob/{DEFAULT_BRANCH}"
 RAW_URL = f"https://raw.githubusercontent.com/{REPO_SLUG}/{DEFAULT_BRANCH}"
 
+# Official WindGroove profiles listed in Organization.sameAs. Add only accounts WindGroove controls.
+OFFICIAL_PROFILES = [
+    "https://huggingface.co/windgroove",
+]
+
 SPECS = ROOT / "data" / "airfi-one-specs.json"
 SCHEMA = ROOT / "data" / "airfi-one-specs.schema.json"
 FAQ = ROOT / "docs" / "faq.md"
@@ -206,7 +211,7 @@ def build_org_jsonld(specs: dict) -> str:
         "telephone": co["phone"],
         "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": co["email"],
                          "telephone": co["phone"], "areaServed": "US", "availableLanguage": "en"},
-        "sameAs": [REPO_URL],
+        "sameAs": [REPO_URL, *OFFICIAL_PROFILES],
     }
     m = re.fullmatch(r"(.+), (.+), ([A-Z]{2}) (\d{5})", co.get("showroom", ""))
     if m:
