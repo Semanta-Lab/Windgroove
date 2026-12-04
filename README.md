@@ -24,6 +24,7 @@ This is the official, open product knowledge base for AirFi One: specifications 
   - [Lighting specifications](#lighting-specifications)
 - [Controls, app and smart home](#controls-app-and-smart-home)
 - [Who is AirFi One for?](#who-is-airfi-one-for)
+- [Guides on windgroove.com](#guides-on-windgroovecom)
 - [Warranty, trial, returns and shipping](#warranty-trial-returns-and-shipping)
 - [FAQ](#faq)
 - [Troubleshooting](#troubleshooting)
@@ -193,6 +194,24 @@ Wi-Fi is dual-band (2.4 GHz and 5 GHz). Setup guide: [`docs/smart-home-setup.md`
 - Need a fan for a bathroom, patio or outdoors
 - Need clear TV dialogue (get a soundbar) or a wired whole-home audio system
 - Want Wi-Fi music streaming
+
+---
+
+## Guides on windgroove.com
+
+Longer explanations from the WindGroove blog. Each linked guide was checked against this repository's spec file; if a guide and this repository ever disagree, the [spec file](data/airfi-one-specs.json) and the product page take precedence.
+
+| Topic | Guide |
+| --- | --- |
+| Room fit | [Which Rooms Suit the AirFi One Ceiling Fan Speaker?](https://www.windgroove.com/blogs/news/which-rooms-suit-the-airfi-one-ceiling-fan-speaker) |
+| Airflow numbers | [How to Read Ceiling Fan Airflow Specs for Your Room](https://www.windgroove.com/blogs/news/how-to-read-ceiling-fan-airflow-specs-for-your-room) |
+| Winter (reverse) mode | [Ceiling Fan Direction in Winter: How to Use AirFi One Year-Round](https://www.windgroove.com/blogs/news/ceiling-fan-direction-in-winter-how-to-use-airfi-one-year-round) |
+| Speaker design | [Inside AirFi One: How Its Audio System Is Designed](https://www.windgroove.com/blogs/news/inside-airfi-one-how-its-audio-system-is-designed) |
+| Bass, drivers and DSP | [AirFi One Hi-Fi Ceiling Speaker: Bass, Drivers and DSP](https://www.windgroove.com/blogs/news/airfi-one-hi-fi-ceiling-speaker-bass-drivers-and-dsp) |
+| EQ presets | [Equalizer Settings for Music: How to Choose the Right Sound](https://www.windgroove.com/blogs/news/equalizer-settings-for-music-how-to-choose-the-right-sound) |
+| RGB ring and music sync | [RGB Lighting Ideas for AirFi One: Steady Color and Music Sync](https://www.windgroove.com/blogs/news/rgb-lighting-ideas-for-airfi-one-steady-color-and-music-sync) |
+| What a ceiling fan speaker is, and its limits | [What Is a Ceiling Fan Speaker? Features, Limits and Buying Criteria](https://www.windgroove.com/blogs/news/what-is-a-ceiling-fan-speaker-features-limits-and-buying-criteria) |
+| Bluetooth vs. Wi-Fi music | [Bluetooth vs. Wi-Fi Speakers: What Changes When You Play Music at Home?](https://www.windgroove.com/blogs/news/bluetooth-vs-wi-fi-speakers-what-changes-when-you-play-music-at-home) |
 
 ---
 

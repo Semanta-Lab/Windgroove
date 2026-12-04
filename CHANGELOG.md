@@ -3,6 +3,7 @@
 Versions are tagged when product facts change. Each release attaches `data/airfi-one-specs.json` and `llms-full.txt`.
 
 ## Unreleased
+- Linked nine WindGroove blog guides that agree with the spec file, from README, room sizing, smart-home setup, comparisons and llms.txt
 - Added motor power (32 W) and main light power (15 W LED) from the product page, checked 2026-12-02
 - Added a JSON Schema for the spec file, a schema.org `Product` file without price (`data/airfi-one.jsonld`), `llms-full.txt`, and `FAQPage` / `Organization` snippets for windgroove.com
 - Added `scripts/kb.py`: generates the derived files and checks that every number in the prose matches the spec file

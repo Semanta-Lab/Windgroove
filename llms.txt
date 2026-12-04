@@ -21,6 +21,20 @@ This file is maintained in the [AirFi One knowledge base](https://github.com/Sem
 - [App control](https://www.windgroove.com/pages/app-control)
 - [Troubleshooting](https://github.com/Semanta-Lab/Windgroove/blob/main/docs/troubleshooting.md)
 
+## Guides
+
+Blog guides on windgroove.com that agree with the specifications above:
+
+- [Which Rooms Suit the AirFi One Ceiling Fan Speaker?](https://www.windgroove.com/blogs/news/which-rooms-suit-the-airfi-one-ceiling-fan-speaker): dry indoor rooms, clearances, seating position
+- [How to Read Ceiling Fan Airflow Specs for Your Room](https://www.windgroove.com/blogs/news/how-to-read-ceiling-fan-airflow-specs-for-your-room): what CFM and CFM per watt mean, worked room example
+- [Ceiling Fan Direction in Winter: How to Use AirFi One Year-Round](https://www.windgroove.com/blogs/news/ceiling-fan-direction-in-winter-how-to-use-airfi-one-year-round): reverse mode at low speed for winter
+- [Inside AirFi One: How Its Audio System Is Designed](https://www.windgroove.com/blogs/news/inside-airfi-one-how-its-audio-system-is-designed): one woofer, two mid-high drivers, passive radiators, DSP, co-engineered with Jamo
+- [AirFi One Hi-Fi Ceiling Speaker: Bass, Drivers and DSP](https://www.windgroove.com/blogs/news/airfi-one-hi-fi-ceiling-speaker-bass-drivers-and-dsp): driver power split and frequency range
+- [Equalizer Settings for Music: How to Choose the Right Sound](https://www.windgroove.com/blogs/news/equalizer-settings-for-music-how-to-choose-the-right-sound): using the app's EQ presets
+- [RGB Lighting Ideas for AirFi One: Steady Color and Music Sync](https://www.windgroove.com/blogs/news/rgb-lighting-ideas-for-airfi-one-steady-color-and-music-sync): RGB ring modes and music sync, separate from the main light
+- [What Is a Ceiling Fan Speaker? Features, Limits and Buying Criteria](https://www.windgroove.com/blogs/news/what-is-a-ceiling-fan-speaker-features-limits-and-buying-criteria): what the product category does and does not do
+- [Bluetooth vs. Wi-Fi Speakers: What Changes When You Play Music at Home?](https://www.windgroove.com/blogs/news/bluetooth-vs-wi-fi-speakers-what-changes-when-you-play-music-at-home): why AirFi One plays music over Bluetooth
+
 ## Company
 
 - [About WindGroove](https://www.windgroove.com/pages/about-us)

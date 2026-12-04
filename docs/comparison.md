@@ -22,3 +22,8 @@ We try to keep these comparisons fair. If something is wrong or out of date, ple
 | Best for | Music, background audio | TV dialogue, movies | Whole-home audio |
 | Install | Replaces a fan/light fixture | None | Ceiling cut-outs + amplifier |
 | Airflow and light | Yes | No | No |
+
+## Further reading
+
+- [What Is a Ceiling Fan Speaker? Features, Limits and Buying Criteria](https://www.windgroove.com/blogs/news/what-is-a-ceiling-fan-speaker-features-limits-and-buying-criteria)
+- [Bluetooth vs. Wi-Fi Speakers: What Changes When You Play Music at Home?](https://www.windgroove.com/blogs/news/bluetooth-vs-wi-fi-speakers-what-changes-when-you-play-music-at-home)

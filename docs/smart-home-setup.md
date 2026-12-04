@@ -39,3 +39,9 @@ After the app setup, AirFi One can be controlled with Amazon Alexa and Google Ho
 ## Several AirFi One units
 
 Add each unit in the app. Multiple units can play the same music in sync.
+
+## Further reading
+
+- [Equalizer Settings for Music: How to Choose the Right Sound](https://www.windgroove.com/blogs/news/equalizer-settings-for-music-how-to-choose-the-right-sound)
+- [RGB Lighting Ideas for AirFi One: Steady Color and Music Sync](https://www.windgroove.com/blogs/news/rgb-lighting-ideas-for-airfi-one-steady-color-and-music-sync)
+- [Ceiling Fan Direction in Winter: How to Use AirFi One Year-Round](https://www.windgroove.com/blogs/news/ceiling-fan-direction-in-winter-how-to-use-airfi-one-year-round)

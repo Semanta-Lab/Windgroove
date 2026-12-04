@@ -41,3 +41,8 @@ Bathrooms, patios and outdoor spaces. These need a fan rated for moisture and ou
 ## Large rooms
 
 Long or open-plan rooms can take more than one AirFi One. Multiple units can play the same music in sync.
+
+## Further reading
+
+- [Which Rooms Suit the AirFi One Ceiling Fan Speaker?](https://www.windgroove.com/blogs/news/which-rooms-suit-the-airfi-one-ceiling-fan-speaker)
+- [How to Read Ceiling Fan Airflow Specs for Your Room](https://www.windgroove.com/blogs/news/how-to-read-ceiling-fan-airflow-specs-for-your-room)

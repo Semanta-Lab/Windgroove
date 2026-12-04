@@ -20,6 +20,10 @@ For orders, returns and warranty claims, see [`SUPPORT.md`](SUPPORT.md). Do not 
 5. **Comparisons must be fair.** Describe product categories, say when another kind of product is the better choice, and do not make claims about named competitors.
 6. **Answer first.** Each FAQ answer and each page starts with the short answer, then gives detail.
 
+## Links to the WindGroove blog
+
+Blog posts are linked as further reading, not used as sources. Before a post is linked, check every AirFi One value in it against the spec file. Do not link a post that states a price, a value that differs from the spec file, or a policy term the policy pages do not state. If a linked post later changes and disagrees, remove the link and open a correction issue.
+
 ## Making a change
 
 1. Change the value in [`data/airfi-one-specs.json`](data/airfi-one-specs.json) first, then update the prose that mentions it (`README.md`, `docs/`, `llms.txt`).
