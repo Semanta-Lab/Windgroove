@@ -30,7 +30,7 @@ https://raw.githubusercontent.com/Semanta-Lab/Windgroove/main/data/airfi-one-spe
 | `lighting` | Main light (`lumens_with_shade` as installed, `lumens_bare` for the LED alone, CRI, colour temperatures, dimming range, power) and RGB ambient ring |
 | `control` | Remote, app, voice assistants, Wi-Fi bands |
 | `installation` | Electrician recommendation, outlet box, minimum clearances |
-| `warranty`, `trial`, `returns`, `shipping` | Policy terms from the refund policy and FAQ |
+| `warranty`, `trial`, `installation_subsidy`, `returns`, `shipping` | Policy terms from the refund policy and FAQ. Amounts that change with offers are `null` |
 | `company` | Contact details |
 
 `fan.noise_db_max` means operating noise is below this value. `control.wifi.bands_ghz` lists the bands units on sale support. `confirmations` records written answers from WindGroove that settle values where official sources disagreed, and which fields they cover.

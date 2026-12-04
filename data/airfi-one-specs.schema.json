@@ -227,14 +227,26 @@
     },
     "trial": {
       "type": "object",
-      "required": ["days", "starts", "type", "prepaid_return_label", "labor_reimbursed"],
+      "required": ["days", "starts", "type", "prepaid_return_label", "labor_reimbursed", "promotions_may_extend"],
       "additionalProperties": false,
       "properties": {
         "days": { "type": "integer", "minimum": 1 },
         "starts": { "type": "string" },
         "type": { "type": "string" },
         "prepaid_return_label": { "type": "boolean" },
-        "labor_reimbursed": { "type": "boolean" }
+        "labor_reimbursed": { "type": "boolean" },
+        "promotions_may_extend": { "type": "boolean", "description": "Promotional offer terms can lengthen the trial window." }
+      }
+    },
+    "installation_subsidy": {
+      "type": "object",
+      "required": ["available_if_kept", "amount_usd", "ends_return_eligibility"],
+      "additionalProperties": false,
+      "properties": {
+        "available_if_kept": { "type": "boolean" },
+        "amount_usd": { "type": ["number", "null"], "description": "Null because the amount changes with offers." },
+        "amount_note": { "type": "string" },
+        "ends_return_eligibility": { "type": "boolean" }
       }
     },
     "returns": {

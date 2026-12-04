@@ -372,6 +372,14 @@
     },
     {
       "@type": "Question",
+      "name": "Is there help with installation costs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If you keep AirFi One, you may be able to claim a professional installation subsidy or credit; the amount depends on the offer at the time of purchase. See the <a href=\"https://www.windgroove.com/policies/refund-policy\">refund policy</a> and the current offer terms on the <a href=\"https://www.windgroove.com/products/windgroove-airfione\">product page</a>. After a subsidy is claimed, that unit can no longer be returned under the trial or the standard return policy. Installation costs are not reimbursed for trial returns."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "What should I check before the electrician leaves?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -423,7 +431,7 @@
       "name": "Is there a trial period?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. You can install and use AirFi One during the first 7 calendar days after delivery and request a return within those 7 days. One prepaid return label is provided after authorization. Installation and removal costs are yours."
+        "text": "Yes. You can install and use AirFi One during the first 7 calendar days after delivery and request a return within those 7 days. One prepaid return label is provided after authorization. Installation and removal costs are yours. Promotions can extend the trial window: the offer terms linked from the <a href=\"https://www.windgroove.com/products/windgroove-airfione\">product page</a> at the time of purchase apply."
       }
     },
     {

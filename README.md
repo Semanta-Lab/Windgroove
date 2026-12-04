@@ -226,9 +226,10 @@ From the [refund policy](https://www.windgroove.com/policies/refund-policy) and 
 | --- | --- |
 | Warranty | 2-year limited warranty from the **original purchase date**. Qualifying defects are handled by replacement with a new unit (no repairs or spare parts). Contact Customer Support for authorization before returning a unit; proof of purchase may be required |
 | Not covered | Improper installation, misuse, abuse, accidents, unauthorized modification, extreme environmental conditions |
-| 7-day in-home trial | Install and use AirFi One during the first **7 calendar days after delivery**; submit the return request within those 7 days. One prepaid return label is provided after authorization. Installation and removal costs are the customer's |
+| 7-day in-home trial | Install and use AirFi One during the first **7 calendar days after delivery**; submit the return request within those 7 days. One prepaid return label is provided after authorization. Installation and removal costs are the customer's. Promotions can extend the trial window; the offer terms linked from the product page at the time of purchase apply |
 | Standard returns | Within **20 calendar days of delivery** (carrier's recorded delivery date); unused, uninstalled, original packaging with all parts. The 20-day window does not extend the 7-day trial |
 | Return shipping | Change of mind: customer pays. Defects, wrong items or shipping damage: WindGroove pays |
+| Installation subsidy | Customers who keep AirFi One may be able to claim a professional installation subsidy or credit. The amount depends on the offer at the time of purchase; see the refund policy and the current offer terms. A unit for which the subsidy is claimed can no longer be returned under the trial or the standard return policy |
 | Restocking fee | None for eligible authorized returns |
 | Shipping | Free standard shipping to the 48 contiguous U.S. states; 1–3 business days processing + about 5–7 business days transit |
 | Payment | PayPal, major credit cards; Klarna subject to approval |

@@ -170,6 +170,9 @@ Only if the ceiling box is rated for ceiling fans.
 ### Is installation included in the price?
 No.
 
+### Is there help with installation costs?
+If you keep AirFi One, you may be able to claim a professional installation subsidy or credit; the amount depends on the offer at the time of purchase. See the [refund policy](https://www.windgroove.com/policies/refund-policy) and the current offer terms on the [product page](https://www.windgroove.com/products/windgroove-airfione). After a subsidy is claimed, that unit can no longer be returned under the trial or the standard return policy. Installation costs are not reimbursed for trial returns.
+
 ### What should I check before the electrician leaves?
 Test all fan speeds and reverse, the main light, the RGB ring, the remote and Bluetooth music.
 
@@ -193,7 +196,7 @@ Improper installation, misuse, abuse, accidents, unauthorized modification and e
 No registration is required. Contact Customer Support for authorization before returning a unit; proof of purchase may be required.
 
 ### Is there a trial period?
-Yes. You can install and use AirFi One during the first 7 calendar days after delivery and request a return within those 7 days. One prepaid return label is provided after authorization. Installation and removal costs are yours.
+Yes. You can install and use AirFi One during the first 7 calendar days after delivery and request a return within those 7 days. One prepaid return label is provided after authorization. Installation and removal costs are yours. Promotions can extend the trial window: the offer terms linked from the [product page](https://www.windgroove.com/products/windgroove-airfione) at the time of purchase apply.
 
 ### What is the standard return policy?
 Return requests can be submitted within 20 calendar days of delivery for products that are unused, uninstalled and in original packaging with all parts. The 20-day window does not extend the 7-day trial.

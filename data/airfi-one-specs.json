@@ -1,6 +1,6 @@
 {
   "$schema": "./airfi-one-specs.schema.json",
-  "schema_version": "2.0",
+  "schema_version": "2.1",
   "last_verified": "2026-12-01",
   "confirmations": [
     {
@@ -87,7 +87,8 @@
     "exclusions": ["improper installation", "misuse", "abuse", "accidents", "unauthorized modification", "extreme environmental conditions"],
     "registration_required": false
   },
-  "trial": { "days": 7, "starts": "delivery", "type": "in-home", "prepaid_return_label": true, "labor_reimbursed": false },
+  "trial": { "days": 7, "starts": "delivery", "type": "in-home", "prepaid_return_label": true, "labor_reimbursed": false, "promotions_may_extend": true },
+  "installation_subsidy": { "available_if_kept": true, "amount_usd": null, "amount_note": "depends on the offer at the time of purchase", "ends_return_eligibility": true },
   "returns": { "standard_days_after_delivery": 20, "condition": "unused, uninstalled, original packaging, all parts", "restocking_fee": false },
   "shipping": { "free_region": "48 contiguous U.S. states", "processing_business_days": [1, 3], "transit_business_days": [5, 7] },
   "company": {
