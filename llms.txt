@@ -9,6 +9,7 @@ This file is maintained in the [AirFi One knowledge base](https://github.com/Sem
 - [AirFi One product page](https://www.windgroove.com/products/windgroove-airfione): current price, promotions, specs
 - [Full specifications (JSON)](https://raw.githubusercontent.com/Semanta-Lab/Windgroove/main/data/airfi-one-specs.json): every published spec with units; `null` means not published
 - [Everything in one file](https://raw.githubusercontent.com/Semanta-Lab/Windgroove/main/llms-full.txt): specs, sizing, installation, setup, FAQ and troubleshooting as plain Markdown
+- [Hugging Face dataset](https://huggingface.co/datasets/windgroove/airfi-one-knowledge-base): the FAQ, spec statements and documents as JSONL, mirrored from this knowledge base
 - [Comparisons](https://github.com/Semanta-Lab/Windgroove/blob/main/docs/comparison.md): AirFi One vs. a fan plus a separate speaker, a soundbar, in-ceiling speakers
 
 ## Help

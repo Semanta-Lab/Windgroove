@@ -3,6 +3,7 @@
 Versions are tagged when product facts change. Each release attaches `data/airfi-one-specs.json` and `llms-full.txt`.
 
 ## Unreleased
+- Published the knowledge base as the Hugging Face dataset `windgroove/airfi-one-knowledge-base` (FAQ, spec statements, documents) and linked it from README and llms.txt
 - Added the installation subsidy (no amount; it changes with offers) and that claiming it ends return eligibility; noted that promotions can extend the trial window (schema 2.1)
 - **Breaking (schema 2.0):** `fan.noise_db_min` is now `fan.noise_db_max`; `lighting.main.lumens` is split into `lumens_bare` and `lumens_with_shade`; new `confirmations` field
 - Wi-Fi corrected to 2.4 GHz only, noise to "below 45 dB", and main light to 850 lm with the shade fitted (2000 lm bare LED), per WindGroove's written confirmation received 2026-12-04

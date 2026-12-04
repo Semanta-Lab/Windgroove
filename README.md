@@ -291,6 +291,7 @@ More: [`docs/troubleshooting.md`](docs/troubleshooting.md).
 | [`data/airfi-one.jsonld`](data/airfi-one.jsonld) | schema.org JSON-LD | `Product` description without price, for retailers, comparison sites and smart-home databases |
 | [`llms.txt`](llms.txt) | Markdown | Short summary and link index for AI assistants |
 | [`llms-full.txt`](llms-full.txt) | Markdown | The whole knowledge base in one file |
+| [Hugging Face dataset](https://huggingface.co/datasets/windgroove/airfi-one-knowledge-base) | JSONL | The FAQ, one-sentence spec statements and full documents, built from this repository, for retrieval and answer checking. Load with `datasets.load_dataset("windgroove/airfi-one-knowledge-base", "faq")` |
 | [`website-snippets/`](website-snippets/) | JSON-LD, Liquid | `Product`, `FAQPage` and `Organization` structured data for windgroove.com |
 
 Field definitions: [`data/README.md`](data/README.md). A `null` value means WindGroove has not published the figure.
