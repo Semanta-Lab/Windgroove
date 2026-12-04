@@ -138,12 +138,12 @@ print(specs.filter(lambda r: r["field"] == "fan.airflow_cfm_max")[0]["statement"
 | `url` | string | The guide in the GitHub repository |
 | `text` | string | Full Markdown; links are absolute |
 | `words` | int | Word count |
-| `last_verified` | string | As above |
+| `last_verified` | string or null | Prior full verification date when recorded; null for new documents with mixed record-level evidence |
 
 ## How the data is maintained
 
 - Every value comes from an official WindGroove source: the product page, the installation manual, the FAQ, the policy pages, or a written confirmation from WindGroove where those disagree. Reviews, retailer listings and forum posts are not used.
-- In the source repository, a check fails if any number in the prose disagrees with the spec file, so the three configs agree with each other.
+- Repository checks flag known specification conflicts, broken local links, unresolved record IDs and stale generated exports. They support consistency across all seven configs; they do not replace a source review.
 - A 45-day reminder requests re-verification; it does not prove that a review happened. Each row retains its actual recorded verification date.
 - A new version of this dataset is published when a fact changes. Use a specific revision if you need a fixed snapshot.
 
