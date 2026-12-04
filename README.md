@@ -4,7 +4,7 @@
 
 This is the official, open product knowledge base for AirFi One: specifications (human- and machine-readable), room sizing, installation requirements, app setup, FAQ and troubleshooting. It is maintained by WindGroove, a smart home brand based in Los Angeles, California.
 
-> **Last verified: 2026-12-01** against [windgroove.com](https://www.windgroove.com), the [AirFi One installation manual](https://cdn.shopify.com/s/files/1/0824/4484/5281/files/AirFi_One_Installation_Manual_PDF.pdf?v=1788335455) and the [refund policy](https://www.windgroove.com/policies/refund-policy). Wi-Fi band, fan noise and main-light output follow WindGroove's written confirmation received 2026-12-04, which replaces older wording on the website. Prices and promotions change; the live source of truth is the [product page](https://www.windgroove.com/products/windgroove-airfione). Found something out of date? Please [report a correction](../../issues/new/choose).
+> **Last verified: 2026-12-01** against [windgroove.com](https://www.windgroove.com), the [AirFi One installation manual](https://cdn.shopify.com/s/files/1/0824/4484/5281/files/AirFi_One_Installation_Manual_PDF.pdf?v=1788335455) and the [refund policy](https://www.windgroove.com/policies/refund-policy). Wi-Fi compatibility and return-shipping exceptions were rechecked against the official FAQ and refund policy on 2026-12-04; the full-audit date above is unchanged. Fan noise and main-light output retain the recorded manufacturer confirmation received 2026-12-04. See `data/source-verification.json` for the scope of this partial review. Prices and promotions change; the live source of truth is the [product page](https://www.windgroove.com/products/windgroove-airfione). Found something out of date? Please [report a correction](../../issues/new/choose).
 
 ---
 
@@ -174,7 +174,7 @@ WindGroove states AirFi One is not a substitute for a soundbar for TV dialogue, 
 | WindGroove app (App Store, Google Play) | Fan, lights, EQ, scenes, settings | Yes |
 | Amazon Alexa / Google Home | Voice control | Yes |
 
-Wi-Fi: 2.4 GHz only; AirFi One cannot join a 5 GHz network. Setup guide: [`docs/smart-home-setup.md`](docs/smart-home-setup.md).
+Wi-Fi: both 2.4 GHz and 5 GHz are supported, per the [official FAQ](https://www.windgroove.com/pages/faq), checked 2026-12-04. Music playback remains Bluetooth-only. Setup guide: [`docs/smart-home-setup.md`](docs/smart-home-setup.md).
 
 ---
 

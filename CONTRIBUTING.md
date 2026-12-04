@@ -48,3 +48,9 @@ Blog posts are linked as further reading, not used as sources. Before a post is 
 ## Licence
 
 By contributing you agree that your contribution is released under [CC BY 4.0](LICENSE).
+
+## Partial reviews and Hugging Face export
+
+For a partial review, keep the full-audit `last_verified` date unchanged. Record the reviewed fields, source URLs, scope and actual date in `data/source-verification.json`. Update the corresponding export metadata in `scripts/export_huggingface.py`. Never date every row as newly verified after reviewing only a subset.
+
+Run `python3 scripts/kb.py build`, then `python3 scripts/export_huggingface.py`, then `python3 scripts/kb.py check --strict`. Review the generated export and publish the contents of `huggingface/` to the existing dataset. GitHub publishing does not automatically publish to Hugging Face.

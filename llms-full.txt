@@ -1,6 +1,6 @@
 # WindGroove AirFi One: full product reference
 
-> WindGroove is a smart home brand based in Los Angeles, California. Its first product, AirFi One (model WG-A1-001), is a 48-inch flush-mount smart DC ceiling fan with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo, a dimmable main light (850 lm with the shade fitted, 2000 lm bare LED; CRI 90, 3000K/4000K/6500K) and an RGB ambient ring. Airflow up to 4,500 CFM (32 W DC motor, 6 speeds, reversible, operating noise below 45 dB); weight 12 kg; dry indoor rooms only. Music plays over Bluetooth; the app, Alexa and Google Home control the fan and lights over 2.4 GHz Wi-Fi (5 GHz is not supported). Installation by a licensed electrician on a ceiling fan-rated box is recommended. 2-year limited warranty from purchase, 7-day in-home trial from delivery, free shipping in the contiguous U.S.
+> WindGroove is a smart home brand based in Los Angeles, California. Its first product, AirFi One (model WG-A1-001), is a 48-inch flush-mount smart DC ceiling fan with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo, a dimmable main light (850 lm with the shade fitted, 2000 lm bare LED; CRI 90, 3000K/4000K/6500K) and an RGB ambient ring. Airflow up to 4,500 CFM (32 W DC motor, 6 speeds, reversible, operating noise below 45 dB); weight 12 kg; dry indoor rooms only. Music plays over Bluetooth; the app, Alexa and Google Home control the fan and lights over 2.4 GHz or 5 GHz Wi-Fi. Installation by a licensed electrician on a ceiling fan-rated box is recommended. 2-year limited warranty from purchase, 7-day in-home trial from delivery, free shipping in the contiguous U.S.
 
 Generated from https://github.com/Semanta-Lab/Windgroove (do not edit by hand). Last verified: 2026-12-01 against the official sources listed in the JSON at the end. Prices and promotions are not included because they change; see https://www.windgroove.com/products/windgroove-airfione.
 
@@ -140,7 +140,7 @@ WindGroove states AirFi One is not a substitute for a soundbar for TV dialogue, 
 | WindGroove app (App Store, Google Play) | Fan, lights, EQ, scenes, settings | Yes |
 | Amazon Alexa / Google Home | Voice control | Yes |
 
-Wi-Fi: 2.4 GHz only; AirFi One cannot join a 5 GHz network. Setup guide: [`docs/smart-home-setup.md`](https://github.com/Semanta-Lab/Windgroove/blob/main/docs/smart-home-setup.md).
+Wi-Fi: both 2.4 GHz and 5 GHz are supported, per the [official FAQ](https://www.windgroove.com/pages/faq), checked 2026-12-04. Music playback remains Bluetooth-only. Setup guide: [`docs/smart-home-setup.md`](https://github.com/Semanta-Lab/Windgroove/blob/main/docs/smart-home-setup.md).
 
 ## Who is AirFi One for?
 
@@ -328,7 +328,7 @@ Pair your device with AirFi One in your Bluetooth settings, then play from any a
 1. Download the **WindGroove** app from the App Store or Google Play, then sign in or register.
 2. Wait until AirFi One's Wi-Fi icon stays solid.
 3. In the app, tap **Add device**, then press and hold the main power button until the setup prompt appears.
-4. Finish setup in the app. Connect AirFi One to a **2.4 GHz** Wi-Fi network; 5 GHz networks are not supported.
+4. Finish setup in the app. Connect AirFi One to a **2.4 GHz or 5 GHz** Wi-Fi network. The [official FAQ](https://www.windgroove.com/pages/faq), checked 2026-12-04, states that neither disabling 5 GHz nor separating the bands is required.
 
 In the app you can control the fan and lights, open audio controls from the music-note button, choose EQ presets and save scenes.
 
@@ -353,7 +353,7 @@ Add each unit in the app. Multiple units can play the same music in sync.
 
 Questions are written the way people ask them in search engines and AI assistants. Each answer starts with the short answer.
 
-Last verified: 2026-12-01 against [windgroove.com](https://www.windgroove.com), the [installation manual](https://cdn.shopify.com/s/files/1/0824/4484/5281/files/AirFi_One_Installation_Manual_PDF.pdf?v=1788335455) and the [refund policy](https://www.windgroove.com/policies/refund-policy). Wi-Fi band, fan noise and main-light output follow WindGroove's written confirmation received 2026-12-04, which replaces older wording on the website.
+Last verified: 2026-12-01 against [windgroove.com](https://www.windgroove.com), the [installation manual](https://cdn.shopify.com/s/files/1/0824/4484/5281/files/AirFi_One_Installation_Manual_PDF.pdf?v=1788335455) and the [refund policy](https://www.windgroove.com/policies/refund-policy). Wi-Fi compatibility and return-shipping exceptions were rechecked against the official FAQ and refund policy on 2026-12-04; the full-audit date above is unchanged. Fan noise and main-light output retain the recorded manufacturer confirmation received 2026-12-04. See `data/source-verification.json` for the scope of this partial review.
 
 ## About the product
 
@@ -479,7 +479,7 @@ Device setup, fan and lighting control, EQ, scenes and settings. It does not str
 Yes. The WindGroove app is on the App Store and Google Play.
 
 ### Does AirFi One work with 5 GHz Wi-Fi?
-No. AirFi One connects to 2.4 GHz Wi-Fi only. Use a 2.4 GHz network when you set it up in the WindGroove app.
+Yes. AirFi One supports both 2.4 GHz and 5 GHz Wi-Fi with its upgraded dual-band module. During setup, either band can be used without disabling 5 GHz or separating the bands. Wi-Fi is for setup and controls; music still plays over Bluetooth only. Source: [official FAQ](https://www.windgroove.com/pages/faq), checked 2026-12-04.
 
 ### Does AirFi One work with Alexa and Google Home?
 Yes, after it is connected to Wi-Fi through the WindGroove app.
@@ -537,7 +537,7 @@ Yes. You can install and use AirFi One during the first 7 calendar days after de
 Return requests can be submitted within 20 calendar days of delivery for products that are unused, uninstalled and in original packaging with all parts. The 20-day window does not extend the 7-day trial.
 
 ### Who pays return shipping?
-You pay for change-of-mind returns. WindGroove pays for defects, wrong items and shipping damage.
+For standard non-quality returns, you arrange and pay return shipping. For eligible, authorized 7-Day Trial returns, WindGroove provides one prepaid return label; installation and removal costs remain yours. For confirmed defects, incorrect items or shipping damage, WindGroove covers authorized return shipping and provides a prepaid label or applicable instructions. All returns require prior authorization. See the [refund policy](https://www.windgroove.com/policies/refund-policy), checked 2026-12-04.
 
 ### Is there a restocking fee?
 No, not for eligible authorized returns.
@@ -580,7 +580,7 @@ Turn off power at the breaker before any electrical work. For anything not cover
 | Question | Answer |
 | --- | --- |
 | Music won't play from the app | The app does not stream music. Pair your device over Bluetooth and play from any music app |
-| Wi-Fi setup fails | AirFi One supports 2.4 GHz Wi-Fi only. Choose a 2.4 GHz network (5 GHz is not supported), check the Wi-Fi password, then run setup again |
+| Wi-Fi setup fails | AirFi One supports both 2.4 GHz and 5 GHz Wi-Fi per the [official FAQ](https://www.windgroove.com/pages/faq). Check network availability and the password, then run setup again |
 | Main light is off but the RGB ring is on | The two lights are controlled separately; turn on the main light |
 | Fan runs but I want it quieter | Lower the speed; operating noise is below 45 dB |
 
@@ -665,8 +665,22 @@ WindGroove is a Los Angeles smart home brand founded by engineers and designers 
     {
       "received": "2026-12-04",
       "from": "WindGroove product team, written answers",
-      "covers": ["control.wifi.bands_ghz", "fan.noise_db_max", "lighting.main.lumens_bare", "lighting.main.lumens_with_shade", "audio.frequency_response"],
+      "covers": [
+        "fan.noise_db_max",
+        "lighting.main.lumens_bare",
+        "lighting.main.lumens_with_shade",
+        "audio.frequency_response"
+      ],
       "note": "Supersedes older wording on windgroove.com for these fields until the website is updated"
+    },
+    {
+      "received": "2026-12-04",
+      "from": "WindGroove official FAQ; owner requested alignment with website",
+      "covers": [
+        "control.wifi.bands_ghz",
+        "returns"
+      ],
+      "note": "Wi-Fi follows https://www.windgroove.com/pages/faq. Return shipping follows https://www.windgroove.com/policies/refund-policy. Does not establish historical hardware revision compatibility."
     }
   ],
   "sources": {
@@ -679,7 +693,11 @@ WindGroove is a Los Angeles smart home brand founded by engineers and designers 
   "brand": "WindGroove",
   "product": "AirFi One",
   "model": "WG-A1-001",
-  "category": ["ceiling fan", "smart ceiling fan", "ceiling fan with speaker"],
+  "category": [
+    "ceiling fan",
+    "smart ceiling fan",
+    "ceiling fan with speaker"
+  ],
   "description": "48-inch flush-mount smart DC ceiling fan (up to 4,500 CFM, 6 reversible speeds, operating noise below 45 dB) with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo, a dimmable main light (850 lm with the shade fitted, 2000 lm bare LED) and an RGB ambient ring.",
   "fan": {
     "diameter_in": 48,
@@ -691,42 +709,115 @@ WindGroove is a Los Angeles smart home brand founded by engineers and designers 
     "downrod": null,
     "blades": 3,
     "blade_mounting": "click-in, no individual blade screws",
-    "motor": { "type": "DC", "power_w": 32, "reversible": true },
+    "motor": {
+      "type": "DC",
+      "power_w": 32,
+      "reversible": true
+    },
     "power_consumption_w": null,
     "speeds": 6,
     "timer": true,
     "airflow_cfm_max": 4500,
     "noise_db_max": 45,
     "rated_input": "100-240 V~, 50/60 Hz",
-    "wiring": ["black (line)", "white (neutral)", "ground"],
+    "wiring": [
+      "black (line)",
+      "white (neutral)",
+      "ground"
+    ],
     "location": "dry indoor"
   },
   "audio": {
     "total_output_w_rms": 80,
     "drivers": [
-      { "role": "woofer", "size_in": 5.25, "count": 1, "power_w_rms": 50, "orientation": "down" },
-      { "role": "mid-high", "size_in": 1.5, "count": 2, "power_w_rms_each": 15, "orientation": "outward, with waveguides" }
+      {
+        "role": "woofer",
+        "size_in": 5.25,
+        "count": 1,
+        "power_w_rms": 50,
+        "orientation": "down"
+      },
+      {
+        "role": "mid-high",
+        "size_in": 1.5,
+        "count": 2,
+        "power_w_rms_each": 15,
+        "orientation": "outward, with waveguides"
+      }
     ],
     "passive_radiators": true,
     "dsp": true,
     "eq_presets": true,
-    "frequency_response": { "low_hz": 45, "high_hz": 20000, "tolerance_db": -10, "condition": "EQ enabled" },
+    "frequency_response": {
+      "low_hz": 45,
+      "high_hz": 20000,
+      "tolerance_db": -10,
+      "condition": "EQ enabled"
+    },
     "partner": "Jamo",
-    "music_source": ["Bluetooth"],
+    "music_source": [
+      "Bluetooth"
+    ],
     "bluetooth_version": null,
     "multi_unit_sync": true,
     "wifi_streaming": false
   },
   "lighting": {
-    "main": { "lumens_bare": 2000, "lumens_with_shade": 850, "cri": 90, "cct_k": [3000, 4000, 6500], "dimming_percent": [10, 100], "power_w": 15 },
-    "ambient": { "type": "RGB", "led_count": 300, "preset_modes": 6, "music_sync": true, "memory": true, "power_w": null },
+    "main": {
+      "lumens_bare": 2000,
+      "lumens_with_shade": 850,
+      "cri": 90,
+      "cct_k": [
+        3000,
+        4000,
+        6500
+      ],
+      "dimming_percent": [
+        10,
+        100
+      ],
+      "power_w": 15
+    },
+    "ambient": {
+      "type": "RGB",
+      "led_count": 300,
+      "preset_modes": 6,
+      "music_sync": true,
+      "memory": true,
+      "power_w": null
+    },
     "independent_control": true
   },
   "control": {
-    "remote": { "included": true, "battery": "coin cell", "functions": ["fan", "timer", "lights", "music playback"] },
-    "app": { "name": "WindGroove", "platforms": ["iOS (App Store)", "Android (Google Play)"], "streams_music": false },
-    "voice": ["Amazon Alexa", "Google Home"],
-    "wifi": { "bands_ghz": [2.4], "required": false }
+    "remote": {
+      "included": true,
+      "battery": "coin cell",
+      "functions": [
+        "fan",
+        "timer",
+        "lights",
+        "music playback"
+      ]
+    },
+    "app": {
+      "name": "WindGroove",
+      "platforms": [
+        "iOS (App Store)",
+        "Android (Google Play)"
+      ],
+      "streams_music": false
+    },
+    "voice": [
+      "Amazon Alexa",
+      "Google Home"
+    ],
+    "wifi": {
+      "bands_ghz": [
+        2.4,
+        5
+      ],
+      "required": false
+    }
   },
   "installation": {
     "electrician": "licensed electrician recommended",
@@ -743,13 +834,46 @@ WindGroove is a Los Angeles smart home brand founded by engineers and designers 
     "type": "limited",
     "starts": "original purchase date",
     "remedy": "replacement with a new unit",
-    "exclusions": ["improper installation", "misuse", "abuse", "accidents", "unauthorized modification", "extreme environmental conditions"],
+    "exclusions": [
+      "improper installation",
+      "misuse",
+      "abuse",
+      "accidents",
+      "unauthorized modification",
+      "extreme environmental conditions"
+    ],
     "registration_required": false
   },
-  "trial": { "days": 7, "starts": "delivery", "type": "in-home", "prepaid_return_label": true, "labor_reimbursed": false, "promotions_may_extend": true },
-  "installation_subsidy": { "available_if_kept": true, "amount_usd": null, "amount_note": "depends on the offer at the time of purchase", "ends_return_eligibility": true },
-  "returns": { "standard_days_after_delivery": 20, "condition": "unused, uninstalled, original packaging, all parts", "restocking_fee": false },
-  "shipping": { "free_region": "48 contiguous U.S. states", "processing_business_days": [1, 3], "transit_business_days": [5, 7] },
+  "trial": {
+    "days": 7,
+    "starts": "delivery",
+    "type": "in-home",
+    "prepaid_return_label": true,
+    "labor_reimbursed": false,
+    "promotions_may_extend": true
+  },
+  "installation_subsidy": {
+    "available_if_kept": true,
+    "amount_usd": null,
+    "amount_note": "depends on the offer at the time of purchase",
+    "ends_return_eligibility": true
+  },
+  "returns": {
+    "standard_days_after_delivery": 20,
+    "condition": "unused, uninstalled, original packaging, all parts",
+    "restocking_fee": false
+  },
+  "shipping": {
+    "free_region": "48 contiguous U.S. states",
+    "processing_business_days": [
+      1,
+      3
+    ],
+    "transit_business_days": [
+      5,
+      7
+    ]
+  },
   "company": {
     "name": "WindGroove",
     "location": "Los Angeles, California",

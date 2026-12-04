@@ -6,8 +6,22 @@
     {
       "received": "2026-12-04",
       "from": "WindGroove product team, written answers",
-      "covers": ["control.wifi.bands_ghz", "fan.noise_db_max", "lighting.main.lumens_bare", "lighting.main.lumens_with_shade", "audio.frequency_response"],
+      "covers": [
+        "fan.noise_db_max",
+        "lighting.main.lumens_bare",
+        "lighting.main.lumens_with_shade",
+        "audio.frequency_response"
+      ],
       "note": "Supersedes older wording on windgroove.com for these fields until the website is updated"
+    },
+    {
+      "received": "2026-12-04",
+      "from": "WindGroove official FAQ; owner requested alignment with website",
+      "covers": [
+        "control.wifi.bands_ghz",
+        "returns"
+      ],
+      "note": "Wi-Fi follows https://www.windgroove.com/pages/faq. Return shipping follows https://www.windgroove.com/policies/refund-policy. Does not establish historical hardware revision compatibility."
     }
   ],
   "sources": {
@@ -20,7 +34,11 @@
   "brand": "WindGroove",
   "product": "AirFi One",
   "model": "WG-A1-001",
-  "category": ["ceiling fan", "smart ceiling fan", "ceiling fan with speaker"],
+  "category": [
+    "ceiling fan",
+    "smart ceiling fan",
+    "ceiling fan with speaker"
+  ],
   "description": "48-inch flush-mount smart DC ceiling fan (up to 4,500 CFM, 6 reversible speeds, operating noise below 45 dB) with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo, a dimmable main light (850 lm with the shade fitted, 2000 lm bare LED) and an RGB ambient ring.",
   "fan": {
     "diameter_in": 48,
@@ -32,42 +50,115 @@
     "downrod": null,
     "blades": 3,
     "blade_mounting": "click-in, no individual blade screws",
-    "motor": { "type": "DC", "power_w": 32, "reversible": true },
+    "motor": {
+      "type": "DC",
+      "power_w": 32,
+      "reversible": true
+    },
     "power_consumption_w": null,
     "speeds": 6,
     "timer": true,
     "airflow_cfm_max": 4500,
     "noise_db_max": 45,
     "rated_input": "100-240 V~, 50/60 Hz",
-    "wiring": ["black (line)", "white (neutral)", "ground"],
+    "wiring": [
+      "black (line)",
+      "white (neutral)",
+      "ground"
+    ],
     "location": "dry indoor"
   },
   "audio": {
     "total_output_w_rms": 80,
     "drivers": [
-      { "role": "woofer", "size_in": 5.25, "count": 1, "power_w_rms": 50, "orientation": "down" },
-      { "role": "mid-high", "size_in": 1.5, "count": 2, "power_w_rms_each": 15, "orientation": "outward, with waveguides" }
+      {
+        "role": "woofer",
+        "size_in": 5.25,
+        "count": 1,
+        "power_w_rms": 50,
+        "orientation": "down"
+      },
+      {
+        "role": "mid-high",
+        "size_in": 1.5,
+        "count": 2,
+        "power_w_rms_each": 15,
+        "orientation": "outward, with waveguides"
+      }
     ],
     "passive_radiators": true,
     "dsp": true,
     "eq_presets": true,
-    "frequency_response": { "low_hz": 45, "high_hz": 20000, "tolerance_db": -10, "condition": "EQ enabled" },
+    "frequency_response": {
+      "low_hz": 45,
+      "high_hz": 20000,
+      "tolerance_db": -10,
+      "condition": "EQ enabled"
+    },
     "partner": "Jamo",
-    "music_source": ["Bluetooth"],
+    "music_source": [
+      "Bluetooth"
+    ],
     "bluetooth_version": null,
     "multi_unit_sync": true,
     "wifi_streaming": false
   },
   "lighting": {
-    "main": { "lumens_bare": 2000, "lumens_with_shade": 850, "cri": 90, "cct_k": [3000, 4000, 6500], "dimming_percent": [10, 100], "power_w": 15 },
-    "ambient": { "type": "RGB", "led_count": 300, "preset_modes": 6, "music_sync": true, "memory": true, "power_w": null },
+    "main": {
+      "lumens_bare": 2000,
+      "lumens_with_shade": 850,
+      "cri": 90,
+      "cct_k": [
+        3000,
+        4000,
+        6500
+      ],
+      "dimming_percent": [
+        10,
+        100
+      ],
+      "power_w": 15
+    },
+    "ambient": {
+      "type": "RGB",
+      "led_count": 300,
+      "preset_modes": 6,
+      "music_sync": true,
+      "memory": true,
+      "power_w": null
+    },
     "independent_control": true
   },
   "control": {
-    "remote": { "included": true, "battery": "coin cell", "functions": ["fan", "timer", "lights", "music playback"] },
-    "app": { "name": "WindGroove", "platforms": ["iOS (App Store)", "Android (Google Play)"], "streams_music": false },
-    "voice": ["Amazon Alexa", "Google Home"],
-    "wifi": { "bands_ghz": [2.4], "required": false }
+    "remote": {
+      "included": true,
+      "battery": "coin cell",
+      "functions": [
+        "fan",
+        "timer",
+        "lights",
+        "music playback"
+      ]
+    },
+    "app": {
+      "name": "WindGroove",
+      "platforms": [
+        "iOS (App Store)",
+        "Android (Google Play)"
+      ],
+      "streams_music": false
+    },
+    "voice": [
+      "Amazon Alexa",
+      "Google Home"
+    ],
+    "wifi": {
+      "bands_ghz": [
+        2.4,
+        5
+      ],
+      "required": false
+    }
   },
   "installation": {
     "electrician": "licensed electrician recommended",
@@ -84,13 +175,46 @@
     "type": "limited",
     "starts": "original purchase date",
     "remedy": "replacement with a new unit",
-    "exclusions": ["improper installation", "misuse", "abuse", "accidents", "unauthorized modification", "extreme environmental conditions"],
+    "exclusions": [
+      "improper installation",
+      "misuse",
+      "abuse",
+      "accidents",
+      "unauthorized modification",
+      "extreme environmental conditions"
+    ],
     "registration_required": false
   },
-  "trial": { "days": 7, "starts": "delivery", "type": "in-home", "prepaid_return_label": true, "labor_reimbursed": false, "promotions_may_extend": true },
-  "installation_subsidy": { "available_if_kept": true, "amount_usd": null, "amount_note": "depends on the offer at the time of purchase", "ends_return_eligibility": true },
-  "returns": { "standard_days_after_delivery": 20, "condition": "unused, uninstalled, original packaging, all parts", "restocking_fee": false },
-  "shipping": { "free_region": "48 contiguous U.S. states", "processing_business_days": [1, 3], "transit_business_days": [5, 7] },
+  "trial": {
+    "days": 7,
+    "starts": "delivery",
+    "type": "in-home",
+    "prepaid_return_label": true,
+    "labor_reimbursed": false,
+    "promotions_may_extend": true
+  },
+  "installation_subsidy": {
+    "available_if_kept": true,
+    "amount_usd": null,
+    "amount_note": "depends on the offer at the time of purchase",
+    "ends_return_eligibility": true
+  },
+  "returns": {
+    "standard_days_after_delivery": 20,
+    "condition": "unused, uninstalled, original packaging, all parts",
+    "restocking_fee": false
+  },
+  "shipping": {
+    "free_region": "48 contiguous U.S. states",
+    "processing_business_days": [
+      1,
+      3
+    ],
+    "transit_business_days": [
+      5,
+      7
+    ]
+  },
   "company": {
     "name": "WindGroove",
     "location": "Los Angeles, California",

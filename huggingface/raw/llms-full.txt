@@ -1,0 +1,887 @@
+# WindGroove AirFi One: full product reference
+
+> WindGroove is a smart home brand based in Los Angeles, California. Its first product, AirFi One (model WG-A1-001), is a 48-inch flush-mount smart DC ceiling fan with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo, a dimmable main light (850 lm with the shade fitted, 2000 lm bare LED; CRI 90, 3000K/4000K/6500K) and an RGB ambient ring. Airflow up to 4,500 CFM (32 W DC motor, 6 speeds, reversible, operating noise below 45 dB); weight 12 kg; dry indoor rooms only. Music plays over Bluetooth; the app, Alexa and Google Home control the fan and lights over 2.4 GHz or 5 GHz Wi-Fi. Installation by a licensed electrician on a ceiling fan-rated box is recommended. 2-year limited warranty from purchase, 7-day in-home trial from delivery, free shipping in the contiguous U.S.
+
+Generated from https://github.com/Semanta-Lab/Windgroove (do not edit by hand). Last verified: 2026-12-01 against the official sources listed in the JSON at the end. Prices and promotions are not included because they change; see https://www.windgroove.com/products/windgroove-airfione.
+
+**WindGroove AirFi One** (model WG-A1-001) is a 48-inch flush-mount smart DC ceiling fan that moves up to 4,500 CFM, has 6 reversible speeds and operating noise below 45 dB. It also has a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Danish audio brand Jamo, and a dimmable main light (850 lm with the shade fitted, 2000 lm bare LED) with an RGB ambient ring. It works with the included remote, the WindGroove app (iOS and Android), Amazon Alexa and Google Home.
+
+This is the official, open product knowledge base for AirFi One: specifications (human- and machine-readable), room sizing, installation requirements, app setup, FAQ and troubleshooting. It is maintained by WindGroove, a smart home brand based in Los Angeles, California.
+
+## At a glance
+
+| | AirFi One |
+| --- | --- |
+| Product type | Smart ceiling fan with built-in speaker and light |
+| Model | WG-A1-001 |
+| Fan size | 48 in (1219 mm), 3 click-in blades, flush mount |
+| Airflow | Up to 4,500 CFM |
+| Motor | 32 W DC, 6 speeds, reversible |
+| Fan noise | Below 45 dB (operating) |
+| Weight | 12 kg (about 26.5 lb) |
+| Room | Open area at least 9 ft (108 in) across; blades at least 7 ft above the floor |
+| Location | Dry indoor rooms only |
+| Mounting | Ceiling fan-rated outlet box; licensed electrician recommended |
+| Speaker | 80 W RMS, co-engineered with Jamo, Bluetooth |
+| Light | Main light 850 lm with the shade fitted (2000 lm bare LED), CRI 90, 3000K / 4000K / 6500K + RGB ambient ring |
+| Control | Remote (included), WindGroove app, Alexa, Google Home |
+| Warranty | 2-year limited from purchase date; qualifying defects replaced with a new unit |
+
+# The ceiling fan
+
+## Fan specifications
+
+| Spec | Value |
+| --- | --- |
+| Model | WG-A1-001 |
+| Blade span | 48 in (1219 mm) |
+| Blades | 3, click-in (no individual blade screws) |
+| Height | 334 mm (about 13 in) |
+| Weight | 12 kg (about 26.5 lb) |
+| Mounting | Flush mount |
+| Motor | DC, 32 W |
+| Speeds | 6 |
+| Direction | Reversible |
+| Timer | Yes (set from the remote) |
+| Maximum airflow | 4,500 CFM |
+| Noise | Below 45 dB (operating noise) |
+| Rated input | 100–240 V~, 50/60 Hz |
+| Wiring | Black (line), white (neutral), ground |
+| Location | Dry, indoor |
+
+## Will a 48-inch AirFi One fit my room?
+
+WindGroove's minimum clearances:
+
+- **At least 30 in** between the blade tips and the nearest wall or obstruction
+- **At least 7 ft** between the bottom of the blades and the floor
+- A **ceiling fan-rated outlet box** at the mounting point
+
+So the open area around the fan must be **at least 108 in (9 ft) across** in every direction:
+
+```
+48 in blades + 30 in clearance × 2 sides = 108 in = 9 ft
+```
+
+| Room (L × W), fan centred | Fits? |
+| --- | --- |
+| 8 × 10 ft | No |
+| 9 × 9 ft | Just, no margin |
+| 10 × 12 ft | Yes |
+| 12 × 14 ft | Yes |
+| 15 × 20 ft | Yes; long rooms may suit two units |
+
+AirFi One is a flush-mount fixture about 13 in tall. Details: [`docs/room-sizing.md`](https://github.com/Semanta-Lab/Windgroove/blob/main/docs/room-sizing.md).
+
+## Where can AirFi One be installed?
+
+**Dry indoor rooms only:** living rooms, bedrooms, kitchens, studios, home offices, game rooms. Do **not** install it in bathrooms, on patios or outdoors; those locations need a fan rated for moisture and outdoor exposure.
+
+## How is AirFi One installed?
+
+- **A licensed electrician is recommended.** The electrician should confirm the ceiling has fan-rated support and suitable wiring.
+- **Turn off power at the breaker** before installing, wiring or servicing.
+- Wiring: black to line (L), white to neutral (N), plus ground.
+- The fixture is designed for quick installation: mount the bracket and fixture, connect the wiring, click in the 3 blades. With a fan-rated box and compatible wiring already in place, this can take as little as about 5 minutes.
+- **Before the electrician leaves, test everything:** all 6 fan speeds, reverse, the main light, the RGB ring, the remote and Bluetooth music.
+- Installation labour is not included in the price.
+
+Checklist: [`docs/installation-checklist.md`](https://github.com/Semanta-Lab/Windgroove/blob/main/docs/installation-checklist.md). Official manual (PDF) and video: [windgroove.com/pages/installation](https://www.windgroove.com/pages/installation).
+
+# The speaker
+
+## Speaker specifications
+
+| Spec | Value |
+| --- | --- |
+| Total output | 80 W RMS |
+| Woofer | 1 × 5.25 in, 50 W RMS, facing down |
+| Mid-high drivers | 2 × 1.5 in, 15 W RMS each, facing outward with waveguides |
+| Enclosure | Passive radiators, DSP tuning |
+| EQ | Presets for bass, midrange and treble balance (in the app) |
+| Frequency response | 45 Hz – 20 kHz (−10 dB, EQ enabled) |
+| Audio partner | Co-engineered with Jamo (Denmark) |
+| Source | Bluetooth (no Wi-Fi needed) |
+| Multi-unit | Several AirFi One units can play the same music in sync |
+
+## How do I play music?
+
+Pair your phone, tablet or computer with AirFi One over Bluetooth and play from any app. Wi-Fi is not needed for music. The remote has music playback controls. AirFi One does not stream music over Wi-Fi.
+
+## Speaker vs. soundbar vs. in-ceiling speakers
+
+| | AirFi One | Soundbar | In-ceiling speakers |
+| --- | --- | --- | --- |
+| Best for | Music and room-filling background audio | TV dialogue and movies | Whole-home audio |
+| Installation | Replaces an existing fan or light fixture | None | Cutting the ceiling, amplifier wiring |
+| Also gives airflow and light | Yes | No | No |
+| Clear TV dialogue | Not its main purpose | Yes | Varies |
+
+WindGroove states AirFi One is not a substitute for a soundbar for TV dialogue, and not a professionally installed whole-home audio system.
+
+# Light and ambience
+
+## Lighting specifications
+
+| Spec | Value |
+| --- | --- |
+| Main light | 850 lm with the shade fitted; 2000 lm bare LED (the shade blocks part of the light). CRI 90, 15 W LED |
+| Colour temperature | 3000K / 4000K / 6500K |
+| Dimming | 10–100% |
+| Ambient ring | 300 RGB LEDs, 6 preset modes including music sync, lighting memory |
+| Independent control | Main light and RGB ring work separately or together |
+
+## Controls, app and smart home
+
+| Method | What it controls | Needs Wi-Fi? |
+| --- | --- | --- |
+| Remote (included, coin-cell battery) | Fan, timer, lights, music playback | No |
+| Bluetooth | Music playback | No |
+| WindGroove app (App Store, Google Play) | Fan, lights, EQ, scenes, settings | Yes |
+| Amazon Alexa / Google Home | Voice control | Yes |
+
+Wi-Fi: both 2.4 GHz and 5 GHz are supported, per the [official FAQ](https://www.windgroove.com/pages/faq), checked 2026-12-04. Music playback remains Bluetooth-only. Setup guide: [`docs/smart-home-setup.md`](https://github.com/Semanta-Lab/Windgroove/blob/main/docs/smart-home-setup.md).
+
+## Who is AirFi One for?
+
+**A good fit if you:**
+
+- Are replacing a ceiling fan or light fixture in a dry indoor room
+- Want a quiet DC fan and would also like music without a speaker on the shelf
+- Want separate control of airflow, white light, colour light and sound
+- Use Alexa or Google Home
+
+**Not the right choice if you:**
+
+- Only need airflow at the lowest price
+- Need a fan larger or smaller than 48 in, or a downrod mount
+- Need a fan for a bathroom, patio or outdoors
+- Need clear TV dialogue (get a soundbar) or a wired whole-home audio system
+- Want Wi-Fi music streaming
+
+## Guides on windgroove.com
+
+Longer explanations from the WindGroove blog. Each linked guide was checked against this repository's spec file; if a guide and this repository ever disagree, the [spec file](https://github.com/Semanta-Lab/Windgroove/blob/main/data/airfi-one-specs.json) and the product page take precedence.
+
+| Topic | Guide |
+| --- | --- |
+| Room fit | [Which Rooms Suit the AirFi One Ceiling Fan Speaker?](https://www.windgroove.com/blogs/news/which-rooms-suit-the-airfi-one-ceiling-fan-speaker) |
+| Airflow numbers | [How to Read Ceiling Fan Airflow Specs for Your Room](https://www.windgroove.com/blogs/news/how-to-read-ceiling-fan-airflow-specs-for-your-room) |
+| Winter (reverse) mode | [Ceiling Fan Direction in Winter: How to Use AirFi One Year-Round](https://www.windgroove.com/blogs/news/ceiling-fan-direction-in-winter-how-to-use-airfi-one-year-round) |
+| Speaker design | [Inside AirFi One: How Its Audio System Is Designed](https://www.windgroove.com/blogs/news/inside-airfi-one-how-its-audio-system-is-designed) |
+| Bass, drivers and DSP | [AirFi One Hi-Fi Ceiling Speaker: Bass, Drivers and DSP](https://www.windgroove.com/blogs/news/airfi-one-hi-fi-ceiling-speaker-bass-drivers-and-dsp) |
+| EQ presets | [Equalizer Settings for Music: How to Choose the Right Sound](https://www.windgroove.com/blogs/news/equalizer-settings-for-music-how-to-choose-the-right-sound) |
+| RGB ring and music sync | [RGB Lighting Ideas for AirFi One: Steady Color and Music Sync](https://www.windgroove.com/blogs/news/rgb-lighting-ideas-for-airfi-one-steady-color-and-music-sync) |
+| What a ceiling fan speaker is, and its limits | [What Is a Ceiling Fan Speaker? Features, Limits and Buying Criteria](https://www.windgroove.com/blogs/news/what-is-a-ceiling-fan-speaker-features-limits-and-buying-criteria) |
+| Music with the fan running | [Music with the Fan On: How AirFi One Controls Noise and Supports Clear Sound](https://www.windgroove.com/blogs/news/music-with-the-fan-on-how-airfi-one-controls-noise-and-supports-clear-sound) |
+| Remote and app, step by step | [AirFi One Remote Control and iPhone App: A Visual Guide](https://www.windgroove.com/blogs/news/airfi-one-remote-control-and-iphone-app-a-visual-guide) |
+| Remote or app not responding | [AirFi One Remote or App Not Working? Troubleshooting Guide](https://www.windgroove.com/blogs/news/airfi-one-remote-or-app-not-working-troubleshooting-guide) |
+| Bluetooth vs. Wi-Fi music | [Bluetooth vs. Wi-Fi Speakers: What Changes When You Play Music at Home?](https://www.windgroove.com/blogs/news/bluetooth-vs-wi-fi-speakers-what-changes-when-you-play-music-at-home) |
+
+## Warranty, trial, returns and shipping
+
+From the [refund policy](https://www.windgroove.com/policies/refund-policy) and [FAQ](https://www.windgroove.com/pages/faq), last verified 2026-12-01:
+
+| Item | Details |
+| --- | --- |
+| Warranty | 2-year limited warranty from the **original purchase date**. Qualifying defects are handled by replacement with a new unit (no repairs or spare parts). Contact Customer Support for authorization before returning a unit; proof of purchase may be required |
+| Not covered | Improper installation, misuse, abuse, accidents, unauthorized modification, extreme environmental conditions |
+| 7-day in-home trial | Install and use AirFi One during the first **7 calendar days after delivery**; submit the return request within those 7 days. One prepaid return label is provided after authorization. Installation and removal costs are the customer's. Promotions can extend the trial window; the offer terms linked from the product page at the time of purchase apply |
+| Standard returns | Within **20 calendar days of delivery** (carrier's recorded delivery date); unused, uninstalled, original packaging with all parts. The 20-day window does not extend the 7-day trial |
+| Return shipping | Change of mind: customer pays. Defects, wrong items or shipping damage: WindGroove pays |
+| Installation subsidy | Customers who keep AirFi One may be able to claim a professional installation subsidy or credit. The amount depends on the offer at the time of purchase; see the refund policy and the current offer terms. A unit for which the subsidy is claimed can no longer be returned under the trial or the standard return policy |
+| Restocking fee | None for eligible authorized returns |
+| Shipping | Free standard shipping to the 48 contiguous U.S. states; 1–3 business days processing + about 5–7 business days transit |
+| Payment | PayPal, major credit cards; Klarna subject to approval |
+| Trade / bulk | Trade Program for designers, contractors and hospitality |
+
+## Contact
+
+- Website: [windgroove.com](https://www.windgroove.com)
+- Support: support@windgroove.com · +1 (213) 465-8383, Mon–Fri, 10:00 AM–4:00 PM PT
+- Showroom: 17745 Valley Blvd, City of Industry, CA 91744 (Mon–Sat 11:00–19:00)
+
+*Jamo is a trademark of its respective owner. Amazon, Alexa, Google and Google Home are trademarks of their respective owners.*
+
+---
+
+# Will a 48-inch AirFi One fit my room?
+
+Short answer: you need a dry indoor room with an open area at least **9 ft (108 in) across** around the fan, at least **7 ft between the bottom of the blades and the floor**, and a **ceiling fan-rated outlet box**.
+
+## WindGroove's clearance rules
+
+| Rule | Minimum |
+| --- | --- |
+| Blade tips to nearest wall or obstruction | 30 in |
+| Bottom of blades to floor | 7 ft |
+| Mounting point | Ceiling fan-rated outlet box |
+| Location | Dry, indoor |
+
+## Minimum clear span
+
+```
+48 in (blade span) + 30 in (left) + 30 in (right) = 108 in = 9 ft
+```
+
+Check both directions from the mounting point, and include obstructions: kitchen cabinets, tall bookshelves, bunk beds, open doors, pendant lights.
+
+## Quick check
+
+| Room (L × W) | Fits if the fan is centred? |
+| --- | --- |
+| 8 × 10 ft | No — 8 ft is less than 9 ft |
+| 9 × 9 ft | Just — no margin |
+| 10 × 12 ft | Yes |
+| 12 × 14 ft | Yes |
+| 15 × 20 ft | Yes |
+| Open-plan, fan over a kitchen island | Check distance to upper cabinets and pendant lights |
+
+## Ceiling height
+
+AirFi One is a flush-mount fixture about 13 in (334 mm) tall. The bottom of the blades must be at least 7 ft above the floor. ENERGY STAR guidance suggests blades 8–9 ft above the floor where the ceiling allows.
+
+## Not suitable
+
+Bathrooms, patios and outdoor spaces. These need a fan rated for moisture and outdoor exposure.
+
+## Large rooms
+
+Long or open-plan rooms can take more than one AirFi One. Multiple units can play the same music in sync.
+
+## Further reading
+
+- [Which Rooms Suit the AirFi One Ceiling Fan Speaker?](https://www.windgroove.com/blogs/news/which-rooms-suit-the-airfi-one-ceiling-fan-speaker)
+- [How to Read Ceiling Fan Airflow Specs for Your Room](https://www.windgroove.com/blogs/news/how-to-read-ceiling-fan-airflow-specs-for-your-room)
+
+---
+
+# AirFi One installation checklist
+
+For homeowners and electricians. This checklist does not replace the official manual — download the [installation manual (PDF)](https://cdn.shopify.com/s/files/1/0824/4484/5281/files/AirFi_One_Installation_Manual_PDF.pdf?v=1788335455) and watch the [installation video](https://www.windgroove.com/pages/installation).
+
+> **Safety:** turn off power at the breaker or fuse before installing, wiring or servicing. A licensed electrician is recommended. Follow local electrical codes.
+
+## Before you buy
+
+- [ ] The room is dry and indoors (not a bathroom, patio or outdoor space)
+- [ ] The open area around the fan is at least 9 ft (108 in) across ([room-sizing.md](https://github.com/Semanta-Lab/Windgroove/blob/main/docs/room-sizing.md))
+- [ ] The bottom of the blades will be at least 7 ft above the floor (AirFi One is a flush-mount fixture about 13 in tall)
+- [ ] The ceiling box is **ceiling fan-rated** and can support 12 kg (26.5 lb), or the electrician will replace it
+- [ ] There is wiring at the mounting point: line (black), neutral (white), ground
+
+## Installation day
+
+- [ ] Power off at the breaker
+- [ ] Electrician confirms fan-rated support and wiring
+- [ ] Mount the hanging bracket and fixture
+- [ ] Connect black to L (line), white to N (neutral), and ground
+- [ ] Click the 3 blades into place
+
+## Before the electrician leaves — test everything
+
+- [ ] Fan runs at all 6 speeds
+- [ ] Reverse works
+- [ ] No wobble at top speed
+- [ ] Main light: on/off, dimming, 3000K / 4000K / 6500K
+- [ ] RGB ring: on, mode change
+- [ ] Remote controls fan, lights and music
+- [ ] Phone pairs over Bluetooth and music plays
+- [ ] Each function works on its own
+
+## After installation
+
+- [ ] Optional: set up the WindGroove app and Wi-Fi ([smart-home-setup.md](https://github.com/Semanta-Lab/Windgroove/blob/main/docs/smart-home-setup.md))
+- [ ] Optional: connect Alexa or Google Home
+- [ ] Keep the original packaging during the 7-day trial (7 calendar days after delivery)
+- [ ] Keep proof of purchase for the 2-year warranty (no registration required)
+
+---
+
+# AirFi One: remote, app, Alexa and Google Home setup
+
+Short answer: the remote and Bluetooth music work out of the box. Wi-Fi and the WindGroove app are optional and are needed only for app control, EQ, scenes, Alexa and Google Home.
+
+Official video guides: [App control](https://www.windgroove.com/pages/app-control) · [Remote control](https://www.windgroove.com/pages/remote-control).
+
+## What works without Wi-Fi
+
+| Feature | How |
+| --- | --- |
+| Fan on/off, 6 speeds, reverse, timer | Remote |
+| Main light, dimming, colour temperature | Remote |
+| RGB ring modes | Remote |
+| Music | Bluetooth from your phone, tablet or computer; playback controls on the remote |
+
+## Remote
+
+- Battery: coin cell. Keep new and used batteries away from children.
+- Timer: press and hold the fan power button to enter timer mode, then set the timer with the buttons.
+- Re-pairing: see the [installation manual](https://cdn.shopify.com/s/files/1/0824/4484/5281/files/AirFi_One_Installation_Manual_PDF.pdf?v=1788335455) (uses the Fan+ and Fan− buttons).
+
+## Music over Bluetooth
+
+Pair your device with AirFi One in your Bluetooth settings, then play from any app. The app does not stream music.
+
+## Set up the WindGroove app (Wi-Fi)
+
+1. Download the **WindGroove** app from the App Store or Google Play, then sign in or register.
+2. Wait until AirFi One's Wi-Fi icon stays solid.
+3. In the app, tap **Add device**, then press and hold the main power button until the setup prompt appears.
+4. Finish setup in the app. Connect AirFi One to a **2.4 GHz or 5 GHz** Wi-Fi network. The [official FAQ](https://www.windgroove.com/pages/faq), checked 2026-12-04, states that neither disabling 5 GHz nor separating the bands is required.
+
+In the app you can control the fan and lights, open audio controls from the music-note button, choose EQ presets and save scenes.
+
+## Alexa and Google Home
+
+After the app setup, AirFi One can be controlled with Amazon Alexa and Google Home. The official video guide covers linking: [windgroove.com/pages/app-control](https://www.windgroove.com/pages/app-control).
+
+## Several AirFi One units
+
+Add each unit in the app. Multiple units can play the same music in sync.
+
+## Further reading
+
+- [AirFi One Remote Control and iPhone App: A Visual Guide](https://www.windgroove.com/blogs/news/airfi-one-remote-control-and-iphone-app-a-visual-guide)
+- [Equalizer Settings for Music: How to Choose the Right Sound](https://www.windgroove.com/blogs/news/equalizer-settings-for-music-how-to-choose-the-right-sound)
+- [RGB Lighting Ideas for AirFi One: Steady Color and Music Sync](https://www.windgroove.com/blogs/news/rgb-lighting-ideas-for-airfi-one-steady-color-and-music-sync)
+- [Ceiling Fan Direction in Winter: How to Use AirFi One Year-Round](https://www.windgroove.com/blogs/news/ceiling-fan-direction-in-winter-how-to-use-airfi-one-year-round)
+
+---
+
+# WindGroove AirFi One — Frequently Asked Questions
+
+Questions are written the way people ask them in search engines and AI assistants. Each answer starts with the short answer.
+
+Last verified: 2026-12-01 against [windgroove.com](https://www.windgroove.com), the [installation manual](https://cdn.shopify.com/s/files/1/0824/4484/5281/files/AirFi_One_Installation_Manual_PDF.pdf?v=1788335455) and the [refund policy](https://www.windgroove.com/policies/refund-policy). Wi-Fi compatibility and return-shipping exceptions were rechecked against the official FAQ and refund policy on 2026-12-04; the full-audit date above is unchanged. Fan noise and main-light output retain the recorded manufacturer confirmation received 2026-12-04. See `data/source-verification.json` for the scope of this partial review.
+
+## About the product
+
+### What is WindGroove AirFi One?
+A 48-inch flush-mount smart DC ceiling fan (up to 4,500 CFM, 6 reversible speeds, operating noise below 45 dB) with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo, a dimmable main light (850 lm with the shade fitted, 2000 lm bare LED) and an RGB ambient ring.
+
+### What is the model number?
+WG-A1-001.
+
+### Who makes AirFi One?
+WindGroove, a smart home brand based in Los Angeles, California. The team comes from EG Group and has over a decade of experience in the global home products industry.
+
+### What does "co-engineered with Jamo" mean?
+WindGroove developed the AirFi One audio system together with Jamo, a Danish loudspeaker brand.
+
+### Is AirFi One a ceiling fan with a speaker attached?
+No. The fan, speaker enclosure and lighting share one housing and one control system.
+
+### Is there more than one size?
+No. AirFi One comes in one size: 48 inches.
+
+## The fan: airflow and motor
+
+### How much air does AirFi One move?
+Up to 4,500 CFM.
+
+### What kind of motor does it have?
+A 32 W DC motor with 6 speeds.
+
+### Does it have a reverse (winter) mode?
+Yes. The motor is reversible.
+
+### Does it have a timer?
+Yes. Press and hold the fan power button on the remote to enter timer mode, then use the buttons to set the timer.
+
+### How quiet is the fan?
+Operating noise is below 45 dB.
+
+### How do the blades attach?
+The 3 blades click into place without individual blade screws.
+
+### How much does AirFi One weigh?
+12 kg (about 26.5 lb).
+
+### How tall is the fixture?
+334 mm (about 13 in).
+
+### Is it a flush-mount or downrod fan?
+Flush mount.
+
+## Room size and location
+
+### What size room does AirFi One need?
+An open area at least 9 ft (108 in) across, so the blade tips are at least 30 in from any wall or obstruction. See [room-sizing.md](https://github.com/Semanta-Lab/Windgroove/blob/main/docs/room-sizing.md).
+
+### How high does my ceiling need to be?
+The bottom of the blades must be at least 7 ft above the floor. The fixture is about 13 in tall.
+
+### Can I install it in a bathroom, on a porch or outdoors?
+No. AirFi One is for dry indoor rooms only. Bathrooms and patios need a fan rated for moisture and outdoor exposure.
+
+### Which rooms suit AirFi One?
+Dry indoor rooms with enough clearance: living rooms, bedrooms, kitchens, studios, home offices and game rooms.
+
+## The speaker
+
+### How powerful is the speaker?
+80 W RMS in total: a 5.25-inch woofer (50 W RMS) and two 1.5-inch mid-high drivers (15 W RMS each), with passive radiators and DSP tuning.
+
+### How is the sound directed?
+The woofer faces down; the two mid-high drivers face outward with waveguides.
+
+### What is the frequency response?
+45 Hz – 20 kHz (−10 dB, with EQ enabled).
+
+### Can I adjust the EQ?
+Yes. EQ presets in the WindGroove app adjust the bass, midrange and treble balance. Open audio controls from the music-note button.
+
+### How do I play music on AirFi One?
+Pair your phone, tablet or computer over Bluetooth and play from any app.
+
+### Does AirFi One support Wi-Fi streaming?
+No. Music plays over Bluetooth only. The app does not stream music.
+
+### Can I control music from the remote?
+Yes. The remote has music playback controls.
+
+### Can several AirFi One fans play the same music?
+Yes. Multiple units can play the same music in sync.
+
+### Can AirFi One replace my soundbar?
+Not for TV dialogue. WindGroove states AirFi One is not a substitute for a soundbar when you want clear TV dialogue.
+
+### Is AirFi One a whole-home audio system?
+No. It is not a professionally installed whole-home audio system.
+
+## Light and ambience
+
+### How bright is the light?
+With the shade fitted, the main light gives 850 lumens. The bare 15 W LED is rated at 2000 lumens; the shade blocks part of the light. CRI 90.
+
+### Can I change the colour temperature?
+Yes: 3000K (warm), 4000K (neutral) and 6500K (cool daylight).
+
+### Is the light dimmable?
+Yes, from 10% to 100%.
+
+### What is the RGB ring?
+A ring of 300 RGB LEDs with 6 preset modes, including music sync, and lighting memory.
+
+### Can I use only the fan, only the light or only the speaker?
+Yes. The fan, main light, RGB light and speaker each work on their own or together.
+
+## Control, app and smart home
+
+### Do I need Wi-Fi to use AirFi One?
+No. The included remote controls the fan, lights and music playback; music plays over Bluetooth.
+
+### What does the WindGroove app do?
+Device setup, fan and lighting control, EQ, scenes and settings. It does not stream music.
+
+### Is the app on iPhone and Android?
+Yes. The WindGroove app is on the App Store and Google Play.
+
+### Does AirFi One work with 5 GHz Wi-Fi?
+Yes. AirFi One supports both 2.4 GHz and 5 GHz Wi-Fi with its upgraded dual-band module. During setup, either band can be used without disabling 5 GHz or separating the bands. Wi-Fi is for setup and controls; music still plays over Bluetooth only. Source: [official FAQ](https://www.windgroove.com/pages/faq), checked 2026-12-04.
+
+### Does AirFi One work with Alexa and Google Home?
+Yes, after it is connected to Wi-Fi through the WindGroove app.
+
+### What battery does the remote use?
+A coin-cell battery. Keep batteries away from children; swallowing one can cause serious injury.
+
+## Installation
+
+### Do I need an electrician?
+A licensed electrician is recommended. They should confirm the ceiling has fan-rated support and suitable wiring.
+
+### What wiring does AirFi One need?
+Black (line), white (neutral) and ground.
+
+### What voltage does it use?
+100–240 V~, 50/60 Hz.
+
+### How long does installation take?
+With a fan-rated box and compatible wiring already in place, the fixture can be mounted in as little as about 5 minutes. Replacing a box or running new wiring takes longer.
+
+### Can I install it where I have a light fixture now?
+Only if the ceiling box is rated for ceiling fans.
+
+### Is installation included in the price?
+No.
+
+### Is there help with installation costs?
+If you keep AirFi One, you may be able to claim a professional installation subsidy or credit; the amount depends on the offer at the time of purchase. See the [refund policy](https://www.windgroove.com/policies/refund-policy) and the current offer terms on the [product page](https://www.windgroove.com/products/windgroove-airfione). After a subsidy is claimed, that unit can no longer be returned under the trial or the standard return policy. Installation costs are not reimbursed for trial returns.
+
+### What should I check before the electrician leaves?
+Test all fan speeds and reverse, the main light, the RGB ring, the remote and Bluetooth music.
+
+## Buying, warranty and returns
+
+### How much does AirFi One cost?
+See the [product page](https://www.windgroove.com/products/windgroove-airfione) for the current price. Promotions change often.
+
+### What payment methods are accepted?
+PayPal and major credit cards. Klarna instalments are available subject to approval.
+
+### What is the warranty?
+A 2-year limited warranty from the original purchase date. Qualifying defects are handled by replacing the unit with a new one; WindGroove does not provide repairs or spare parts under the warranty.
+
+### What does the warranty not cover?
+Improper installation, misuse, abuse, accidents, unauthorized modification and extreme environmental conditions.
+
+### Do I need to register the warranty?
+No registration is required. Contact Customer Support for authorization before returning a unit; proof of purchase may be required.
+
+### Is there a trial period?
+Yes. You can install and use AirFi One during the first 7 calendar days after delivery and request a return within those 7 days. One prepaid return label is provided after authorization. Installation and removal costs are yours. Promotions can extend the trial window: the offer terms linked from the [product page](https://www.windgroove.com/products/windgroove-airfione) at the time of purchase apply.
+
+### What is the standard return policy?
+Return requests can be submitted within 20 calendar days of delivery for products that are unused, uninstalled and in original packaging with all parts. The 20-day window does not extend the 7-day trial.
+
+### Who pays return shipping?
+For standard non-quality returns, you arrange and pay return shipping. For eligible, authorized 7-Day Trial returns, WindGroove provides one prepaid return label; installation and removal costs remain yours. For confirmed defects, incorrect items or shipping damage, WindGroove covers authorized return shipping and provides a prepaid label or applicable instructions. All returns require prior authorization. See the [refund policy](https://www.windgroove.com/policies/refund-policy), checked 2026-12-04.
+
+### Is there a restocking fee?
+No, not for eligible authorized returns.
+
+### Is shipping free?
+Yes, standard shipping is free to the 48 contiguous U.S. states.
+
+### How long does delivery take?
+1–3 business days processing, then about 5–7 business days in transit.
+
+### Do you ship to Alaska, Hawaii or outside the U.S.?
+Contact WindGroove with your full address before ordering.
+
+### Is there a trade or bulk programme?
+Yes. Designers, contractors, hospitality teams and other professionals can apply to the Trade Program.
+
+### How do I contact support?
+Email support@windgroove.com or call +1 (213) 465-8383, Monday–Friday, 10:00 AM–4:00 PM PT.
+
+### Can I see AirFi One in person?
+Yes, at the showroom: 17745 Valley Blvd, City of Industry, CA 91744, Monday–Saturday 11:00–19:00.
+
+---
+
+# AirFi One troubleshooting
+
+Turn off power at the breaker before any electrical work. For anything not covered here, contact support@windgroove.com or +1 (213) 465-8383 (Mon–Fri, 10:00 AM–4:00 PM PT).
+
+## From the installation manual
+
+| Symptom | What to do |
+| --- | --- |
+| Fan not spinning | Confirm power, check the wall switch, check that the fan is on and the speed setting; reset the fan if needed |
+| Remote not controlling the fan | Check the battery and its contact; re-pair the remote (the manual's pairing step uses the Fan+ and Fan− buttons) |
+| App won't connect | Wait until the Wi-Fi icon stays solid, then run setup again |
+| Lights or speaker not working | Check power and reconnect the device |
+
+## Common questions
+
+| Question | Answer |
+| --- | --- |
+| Music won't play from the app | The app does not stream music. Pair your device over Bluetooth and play from any music app |
+| Wi-Fi setup fails | AirFi One supports both 2.4 GHz and 5 GHz Wi-Fi per the [official FAQ](https://www.windgroove.com/pages/faq). Check network availability and the password, then run setup again |
+| Main light is off but the RGB ring is on | The two lights are controlled separately; turn on the main light |
+| Fan runs but I want it quieter | Lower the speed; operating noise is below 45 dB |
+
+## Further reading
+
+- [AirFi One Remote or App Not Working? Troubleshooting Guide](https://www.windgroove.com/blogs/news/airfi-one-remote-or-app-not-working-troubleshooting-guide)
+
+---
+
+# AirFi One compared
+
+We try to keep these comparisons fair. If something is wrong or out of date, please open an issue.
+
+## AirFi One vs. a ceiling fan + a separate Bluetooth speaker
+
+| | AirFi One | Ceiling fan + separate speaker |
+| --- | --- | --- |
+| Devices in the room | 1 | 2 or more |
+| Shelf/floor space and cables | None | Speaker plus power cable |
+| Sound position | From the ceiling, spread across the room | Wherever the speaker sits |
+| Controls | One remote, one app, Alexa/Google | Separate per device |
+| Upgrading one part later | Replace the whole fixture | Replace only the fan or only the speaker |
+| Cost | One purchase | Depends on the two products chosen |
+
+**Choose AirFi One** when you want fewer devices and sound from above. **Choose separate products** when you want to upgrade the fan and speaker independently or need a specific speaker ecosystem (AirPlay, Sonos).
+
+## AirFi One vs. soundbar vs. in-ceiling speakers
+
+| | AirFi One | Soundbar | In-ceiling speakers |
+| --- | --- | --- | --- |
+| Best for | Music, background audio | TV dialogue, movies | Whole-home audio |
+| Install | Replaces a fan/light fixture | None | Ceiling cut-outs + amplifier |
+| Airflow and light | Yes | No | No |
+
+## Further reading
+
+- [What Is a Ceiling Fan Speaker? Features, Limits and Buying Criteria](https://www.windgroove.com/blogs/news/what-is-a-ceiling-fan-speaker-features-limits-and-buying-criteria)
+- [Bluetooth vs. Wi-Fi Speakers: What Changes When You Play Music at Home?](https://www.windgroove.com/blogs/news/bluetooth-vs-wi-fi-speakers-what-changes-when-you-play-music-at-home)
+
+---
+
+# WindGroove press kit
+
+## Boilerplate (50 words)
+
+WindGroove is a Los Angeles smart home brand founded by engineers and designers from EG Group. Its first product, AirFi One, is a 48-inch smart DC ceiling fan with a built-in 80 W RMS hi-fi speaker co-engineered with Jamo and an integrated light, designed to bring airflow, sound and light into one fixture.
+
+## Key facts
+
+| | |
+| --- | --- |
+| Company | WindGroove, Los Angeles, California |
+| Product | AirFi One |
+| Category | Smart ceiling fan with built-in speaker |
+| Launch | Kickstarter, 2026; press announcement September 7, 2026 |
+| Model | WG-A1-001 |
+| Fan | 48 in flush mount, up to 4,500 CFM, DC motor, 6 speeds, reversible, operating noise below 45 dB, 12 kg |
+| Speaker | 80 W RMS, co-engineered with Jamo |
+| Light | Main light 850 lm with the shade fitted (2000 lm bare LED), CRI 90 + RGB ambient ring |
+| Smart home | WindGroove app, Alexa, Google Home |
+| Warranty | 2-year limited |
+
+## Coverage
+
+| Date | Outlet | Headline |
+| --- | --- | --- |
+| 2026-09-22 | New Atlas (sponsored) | [Meet WindGroove AirFi One](https://newatlas.com/sponsored-content/meet-windgroove-airfi-one-the-worlds-first-hi-fi-ceiling-vibe-system/) |
+| 2026-09 | XDA Developers | [WindGroove's AirFi One could turn your ceiling into a smart home hub](https://www.xda-developers.com/windgroove-airfi-one-smart-home-hub/) |
+| 2026-09 | Geeky Gadgets | [WindGroove AirFi One](https://www.geeky-gadgets.com/windgroove-airfi-one/) |
+| 2026-09-07 | ACCESS Newswire (press release) | [WindGroove Introduces AirFi One](https://www.morningstar.com/news/accesswire/1217582msn/windgroove-introduces-airfi-one-a-ceiling-based-home-entertainment-system-combining-hi-fi-sound-light-and-airflow) |
+
+---
+
+# Specifications (JSON)
+
+```json
+{
+  "$schema": "./airfi-one-specs.schema.json",
+  "schema_version": "2.1",
+  "last_verified": "2026-12-01",
+  "confirmations": [
+    {
+      "received": "2026-12-04",
+      "from": "WindGroove product team, written answers",
+      "covers": [
+        "fan.noise_db_max",
+        "lighting.main.lumens_bare",
+        "lighting.main.lumens_with_shade",
+        "audio.frequency_response"
+      ],
+      "note": "Supersedes older wording on windgroove.com for these fields until the website is updated"
+    },
+    {
+      "received": "2026-12-04",
+      "from": "WindGroove official FAQ; owner requested alignment with website",
+      "covers": [
+        "control.wifi.bands_ghz",
+        "returns"
+      ],
+      "note": "Wi-Fi follows https://www.windgroove.com/pages/faq. Return shipping follows https://www.windgroove.com/policies/refund-policy. Does not establish historical hardware revision compatibility."
+    }
+  ],
+  "sources": {
+    "product_page": "https://www.windgroove.com/products/windgroove-airfione",
+    "installation_manual": "https://cdn.shopify.com/s/files/1/0824/4484/5281/files/AirFi_One_Installation_Manual_PDF.pdf?v=1788335455",
+    "faq": "https://www.windgroove.com/pages/faq",
+    "refund_policy": "https://www.windgroove.com/policies/refund-policy",
+    "repository": "https://github.com/Semanta-Lab/Windgroove"
+  },
+  "brand": "WindGroove",
+  "product": "AirFi One",
+  "model": "WG-A1-001",
+  "category": [
+    "ceiling fan",
+    "smart ceiling fan",
+    "ceiling fan with speaker"
+  ],
+  "description": "48-inch flush-mount smart DC ceiling fan (up to 4,500 CFM, 6 reversible speeds, operating noise below 45 dB) with a built-in 80 W RMS hi-fi Bluetooth speaker co-engineered with Jamo, a dimmable main light (850 lm with the shade fitted, 2000 lm bare LED) and an RGB ambient ring.",
+  "fan": {
+    "diameter_in": 48,
+    "diameter_mm": 1219,
+    "height_mm": 334,
+    "weight_kg": 12,
+    "weight_lb": 26.5,
+    "mounting": "flush mount",
+    "downrod": null,
+    "blades": 3,
+    "blade_mounting": "click-in, no individual blade screws",
+    "motor": {
+      "type": "DC",
+      "power_w": 32,
+      "reversible": true
+    },
+    "power_consumption_w": null,
+    "speeds": 6,
+    "timer": true,
+    "airflow_cfm_max": 4500,
+    "noise_db_max": 45,
+    "rated_input": "100-240 V~, 50/60 Hz",
+    "wiring": [
+      "black (line)",
+      "white (neutral)",
+      "ground"
+    ],
+    "location": "dry indoor"
+  },
+  "audio": {
+    "total_output_w_rms": 80,
+    "drivers": [
+      {
+        "role": "woofer",
+        "size_in": 5.25,
+        "count": 1,
+        "power_w_rms": 50,
+        "orientation": "down"
+      },
+      {
+        "role": "mid-high",
+        "size_in": 1.5,
+        "count": 2,
+        "power_w_rms_each": 15,
+        "orientation": "outward, with waveguides"
+      }
+    ],
+    "passive_radiators": true,
+    "dsp": true,
+    "eq_presets": true,
+    "frequency_response": {
+      "low_hz": 45,
+      "high_hz": 20000,
+      "tolerance_db": -10,
+      "condition": "EQ enabled"
+    },
+    "partner": "Jamo",
+    "music_source": [
+      "Bluetooth"
+    ],
+    "bluetooth_version": null,
+    "multi_unit_sync": true,
+    "wifi_streaming": false
+  },
+  "lighting": {
+    "main": {
+      "lumens_bare": 2000,
+      "lumens_with_shade": 850,
+      "cri": 90,
+      "cct_k": [
+        3000,
+        4000,
+        6500
+      ],
+      "dimming_percent": [
+        10,
+        100
+      ],
+      "power_w": 15
+    },
+    "ambient": {
+      "type": "RGB",
+      "led_count": 300,
+      "preset_modes": 6,
+      "music_sync": true,
+      "memory": true,
+      "power_w": null
+    },
+    "independent_control": true
+  },
+  "control": {
+    "remote": {
+      "included": true,
+      "battery": "coin cell",
+      "functions": [
+        "fan",
+        "timer",
+        "lights",
+        "music playback"
+      ]
+    },
+    "app": {
+      "name": "WindGroove",
+      "platforms": [
+        "iOS (App Store)",
+        "Android (Google Play)"
+      ],
+      "streams_music": false
+    },
+    "voice": [
+      "Amazon Alexa",
+      "Google Home"
+    ],
+    "wifi": {
+      "bands_ghz": [
+        2.4,
+        5
+      ],
+      "required": false
+    }
+  },
+  "installation": {
+    "electrician": "licensed electrician recommended",
+    "outlet_box": "ceiling fan-rated",
+    "min_blade_to_wall_in": 30,
+    "min_blade_to_floor_ft": 7,
+    "min_clear_span_in": 108,
+    "sloped_ceiling": null,
+    "labor_included": false
+  },
+  "certifications": null,
+  "warranty": {
+    "years": 2,
+    "type": "limited",
+    "starts": "original purchase date",
+    "remedy": "replacement with a new unit",
+    "exclusions": [
+      "improper installation",
+      "misuse",
+      "abuse",
+      "accidents",
+      "unauthorized modification",
+      "extreme environmental conditions"
+    ],
+    "registration_required": false
+  },
+  "trial": {
+    "days": 7,
+    "starts": "delivery",
+    "type": "in-home",
+    "prepaid_return_label": true,
+    "labor_reimbursed": false,
+    "promotions_may_extend": true
+  },
+  "installation_subsidy": {
+    "available_if_kept": true,
+    "amount_usd": null,
+    "amount_note": "depends on the offer at the time of purchase",
+    "ends_return_eligibility": true
+  },
+  "returns": {
+    "standard_days_after_delivery": 20,
+    "condition": "unused, uninstalled, original packaging, all parts",
+    "restocking_fee": false
+  },
+  "shipping": {
+    "free_region": "48 contiguous U.S. states",
+    "processing_business_days": [
+      1,
+      3
+    ],
+    "transit_business_days": [
+      5,
+      7
+    ]
+  },
+  "company": {
+    "name": "WindGroove",
+    "location": "Los Angeles, California",
+    "showroom": "17745 Valley Blvd, City of Industry, CA 91744",
+    "email": "support@windgroove.com",
+    "phone": "+1-213-465-8383",
+    "website": "https://www.windgroove.com"
+  },
+  "_null_means": "not yet published by WindGroove or conflicting across official sources; see issues"
+}
+```

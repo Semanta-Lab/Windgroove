@@ -390,8 +390,9 @@ def check_facts(errors: list[str]) -> None:
         (r"\$\s?\d", "price; prices change, link to the product page instead"),
         (r"WINDGROOVE_ORG|\bTODO\b|\bTBD\b|lorem ipsum", "placeholder text"),
         (r"as (?:low|quiet|quietly) as \d+\s*dB", "noise is stated as 'below 45 dB' (WindGroove confirmation, 2026-12-04)"),
-        (r"dual[- ]band|5\s?GHz (?:and|or|/) 2\.4|2\.4\s?(?:GHz)?\s?(?:and|or|/) 5\s?GHz", "units on sale support 2.4 GHz Wi-Fi only"),
     ]
+    if 5 in specs["control"]["wifi"]["bands_ghz"]:
+        banned.append((r"2\.4\s?GHz (?:Wi-Fi )?only|5\s?GHz (?:networks? (?:are|is) |is )?not supported|cannot join a 5\s?GHz", "Wi-Fi wording conflicts with the current dual-band specification"))
     main = specs["lighting"]["main"]
     light_conditions = {float(main["lumens_bare"]): "bare", float(main["lumens_with_shade"]): "shade"}
     for p in content_files():

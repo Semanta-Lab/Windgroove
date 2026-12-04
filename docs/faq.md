@@ -2,7 +2,7 @@
 
 Questions are written the way people ask them in search engines and AI assistants. Each answer starts with the short answer.
 
-Last verified: 2026-12-01 against [windgroove.com](https://www.windgroove.com), the [installation manual](https://cdn.shopify.com/s/files/1/0824/4484/5281/files/AirFi_One_Installation_Manual_PDF.pdf?v=1788335455) and the [refund policy](https://www.windgroove.com/policies/refund-policy). Wi-Fi band, fan noise and main-light output follow WindGroove's written confirmation received 2026-12-04, which replaces older wording on the website.
+Last verified: 2026-12-01 against [windgroove.com](https://www.windgroove.com), the [installation manual](https://cdn.shopify.com/s/files/1/0824/4484/5281/files/AirFi_One_Installation_Manual_PDF.pdf?v=1788335455) and the [refund policy](https://www.windgroove.com/policies/refund-policy). Wi-Fi compatibility and return-shipping exceptions were rechecked against the official FAQ and refund policy on 2026-12-04; the full-audit date above is unchanged. Fan noise and main-light output retain the recorded manufacturer confirmation received 2026-12-04. See `data/source-verification.json` for the scope of this partial review.
 
 ---
 
@@ -140,7 +140,7 @@ Device setup, fan and lighting control, EQ, scenes and settings. It does not str
 Yes. The WindGroove app is on the App Store and Google Play.
 
 ### Does AirFi One work with 5 GHz Wi-Fi?
-No. AirFi One connects to 2.4 GHz Wi-Fi only. Use a 2.4 GHz network when you set it up in the WindGroove app.
+Yes. AirFi One supports both 2.4 GHz and 5 GHz Wi-Fi with its upgraded dual-band module. During setup, either band can be used without disabling 5 GHz or separating the bands. Wi-Fi is for setup and controls; music still plays over Bluetooth only. Source: [official FAQ](https://www.windgroove.com/pages/faq), checked 2026-12-04.
 
 ### Does AirFi One work with Alexa and Google Home?
 Yes, after it is connected to Wi-Fi through the WindGroove app.
@@ -202,7 +202,7 @@ Yes. You can install and use AirFi One during the first 7 calendar days after de
 Return requests can be submitted within 20 calendar days of delivery for products that are unused, uninstalled and in original packaging with all parts. The 20-day window does not extend the 7-day trial.
 
 ### Who pays return shipping?
-You pay for change-of-mind returns. WindGroove pays for defects, wrong items and shipping damage.
+For standard non-quality returns, you arrange and pay return shipping. For eligible, authorized 7-Day Trial returns, WindGroove provides one prepaid return label; installation and removal costs remain yours. For confirmed defects, incorrect items or shipping damage, WindGroove covers authorized return shipping and provides a prepaid label or applicable instructions. All returns require prior authorization. See the [refund policy](https://www.windgroove.com/policies/refund-policy), checked 2026-12-04.
 
 ### Is there a restocking fee?
 No, not for eligible authorized returns.

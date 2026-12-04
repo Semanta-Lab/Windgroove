@@ -16,7 +16,7 @@ Turn off power at the breaker before any electrical work. For anything not cover
 | Question | Answer |
 | --- | --- |
 | Music won't play from the app | The app does not stream music. Pair your device over Bluetooth and play from any music app |
-| Wi-Fi setup fails | AirFi One supports 2.4 GHz Wi-Fi only. Choose a 2.4 GHz network (5 GHz is not supported), check the Wi-Fi password, then run setup again |
+| Wi-Fi setup fails | AirFi One supports both 2.4 GHz and 5 GHz Wi-Fi per the [official FAQ](https://www.windgroove.com/pages/faq). Check network availability and the password, then run setup again |
 | Main light is off but the RGB ring is on | The two lights are controlled separately; turn on the main light |
 | Fan runs but I want it quieter | Lower the speed; operating noise is below 45 dB |
 
