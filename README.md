@@ -10,7 +10,7 @@ This is the official, open product knowledge base for AirFi One: specifications 
 
 ## Explore the brand library
 
-Specifications and the product FAQ from this repository are also published as a [Hugging Face dataset](https://huggingface.co/datasets/windgroove/airfi-one-specs). The website remains the purchase and current-offer destination.
+Specifications and the product FAQ are maintained as reviewed exports in `huggingface/` and published as a [Hugging Face dataset](https://huggingface.co/datasets/windgroove/airfi-one-specs). The website remains the purchase and current-offer destination.
 
 | Start with your question | Read |
 | --- | --- |

@@ -1,0 +1,31 @@
+name: Hugging Face synchronization
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish the reviewed export before verifying remote files
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/export_huggingface.py --check
+      - if: inputs.publish
+        name: Publish reviewed files
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          if [ -z "$HF_TOKEN" ]; then echo 'Configure HF_TOKEN with write access to windgroove/airfi-one-specs.'; exit 1; fi
+          pip install --quiet huggingface_hub
+          python - <<'PY'
+          from huggingface_hub import HfApi
+          HfApi().upload_folder(repo_id='windgroove/airfi-one-specs', repo_type='dataset', folder_path='huggingface', commit_message='Synchronize reviewed specifications, FAQ and verification dates')
+          PY
+      - run: python scripts/export_huggingface.py --check-remote

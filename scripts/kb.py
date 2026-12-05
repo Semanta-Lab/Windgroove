@@ -369,15 +369,15 @@ def fact_rules(specs: dict) -> list[tuple[str, str, set]]:
     fan, audio, main = specs["fan"], specs["audio"], specs["lighting"]["main"]
     driver_watts = {d.get("power_w_rms", d.get("power_w_rms_each")) for d in audio["drivers"]}
     return [
-        ("airflow in CFM", r"([\d,]+)\s*CFM", {fan["airflow_cfm_max"]}),
+        ("airflow in CFM", r"(\d[\d,]*)\s*CFM", {fan["airflow_cfm_max"]}),
         ("fan noise in dB", r"(?<![\d−-])(\d+)\s*dB\b", {fan["noise_db_max"]}),
         ("speaker power in W RMS", r"(\d+)\s*W RMS", {audio["total_output_w_rms"]} | driver_watts),
-        ("light output in lumens", r"([\d,]+)[\s-]*(?:lm\b|lumens?\b)", {main["lumens_bare"], main["lumens_with_shade"]}),
+        ("light output in lumens", r"(\d[\d,]*)[\s-]*(?:lm\b|lumens?\b)", {main["lumens_bare"], main["lumens_with_shade"]}),
         ("CRI", r"CRI\s*(\d+)", {main["cri"]}),
         ("colour temperature in K", r"\b(\d{4})\s?K\b", set(main["cct_k"])),
         ("weight in kg", r"([\d.]+)\s*kg\b", {fan["weight_kg"]}),
         ("weight in lb", r"([\d.]+)\s*lb\b", {fan["weight_lb"]}),
-        ("dimension in mm", r"([\d,]+)\s*mm\b", {fan["diameter_mm"], fan["height_mm"]}),
+        ("dimension in mm", r"(\d[\d,]*)\s*mm\b", {fan["diameter_mm"], fan["height_mm"]}),
         ("number of fan speeds", r"(\d+)\s+(?:reversible\s+)?(?:fan\s+)?speeds\b", {fan["speeds"]}),
         ("warranty length in years", r"(\d+)-year", {specs["warranty"]["years"]}),
         ("trial length in days", r"(\d+)-day (?:in-home )?trial", {specs["trial"]["days"]}),
@@ -390,7 +390,7 @@ def subsidy_amount_ok(prose: str, start: int, specs: dict) -> bool:
     """The one dollar figure allowed in answer prose: the installation subsidy from the refund
     policy, on a line that says 'subsidy'. It is a policy term, not a price."""
     amount = specs["installation_subsidy"]["amount_usd"]
-    m = re.match(r"\s?([\d,]+)", prose[start - 1:])
+    m = re.match(r"\s?(\d[\d,]*)", prose[start - 1:])
     return (amount is not None and m is not None and "subsid" in prose.lower()
             and number(m.group(1)) == float(amount))
 
@@ -421,7 +421,7 @@ def check_facts(errors: list[str]) -> None:
                     if number(found) not in {float(a) for a in allowed}:
                         ok = ", ".join(str(a) for a in sorted(allowed))
                         errors.append(f"{where}: {what} is {found} here but {ok} in the spec file")
-            for found in re.findall(r"([\d,]+)[\s-]*(?:lm\b|lumens?\b)", prose, flags=re.I):
+            for found in re.findall(r"(\d[\d,]*)[\s-]*(?:lm\b|lumens?\b)", prose, flags=re.I):
                 word = light_conditions.get(number(found))
                 if word and word not in prose.lower():
                     errors.append(f"{where}: {found} lm needs its condition on the same line ('{word}'): "
