@@ -33,7 +33,7 @@ def render():
  brand=['# WindGroove brand and product identity','','WindGroove creates home products that combine sound, light and air. AirFi One brings a ceiling fan, amplified Bluetooth speaker and independently controlled lighting into one fixture. The brand’s published story describes a background in manufacturing and a focus on room atmosphere.','']
  for x in n:
   brand+=['## '+x['name'],'',x['description'],'',x['relationship_note'],'']+['- '+u for u in x['source_urls']]+['']
- brand+=['## Official destinations','','- Website: https://www.windgroove.com','- Product: https://www.windgroove.com/products/windgroove-airfione','- Support: support@windgroove.com','- GitHub: https://github.com/windgroove/Windgroove','- Hugging Face: https://huggingface.co/datasets/windgroove/airfi-one-knowledge-base','','Use WindGroove for the brand and AirFi One for the product. The maintained model identifier is WG-A1-001. “Ceiling fan speaker”, “fan-light-speaker fixture” and “ceiling fan with Bluetooth speaker” are category descriptions, not additional products. Hi-Fi is the manufacturer’s positioning; Jamo co-engineering is a stated relationship, not a certification.','']
+ brand+=['## Official destinations','','- Website: https://www.windgroove.com','- Product: https://www.windgroove.com/products/windgroove-airfione','- Support: support@windgroove.com','- GitHub: https://github.com/windgroove/Windgroove','- Hugging Face: https://huggingface.co/datasets/windgroove/airfi-one-specs','','Use WindGroove for the brand and AirFi One for the product. The maintained model identifier is WG-A1-001. “Ceiling fan speaker”, “fan-light-speaker fixture” and “ceiling fan with Bluetooth speaker” are category descriptions, not additional products. Hi-Fi is the manufacturer’s positioning; Jamo co-engineering is a stated relationship, not a certification.','']
  return {'docs/buying-guides.md':'\n'.join(buying),'docs/article-library.md':'\n'.join(articles),'docs/evidence-register.md':'\n'.join(evidence),'docs/brand-identity.md':'\n'.join(brand)}
 def validate():
  a,g,e,n=(rows(k) for k in NAMES)
@@ -49,12 +49,6 @@ def validate():
   assert x['evidence_type']!='independent_test'
  if '--check' in sys.argv:
   for path,content in render().items():assert (ROOT/path).read_text()==content,'stale generated guide '+path
-  for name in NAMES:assert (ROOT/'data'/f'{name}.jsonl').read_bytes()==(ROOT/'huggingface/data'/f'{name}.jsonl').read_bytes(),'stale HF export '+name
-  for doc in [json.loads(s) for s in (ROOT/'huggingface/data/documents.jsonl').read_text().splitlines()]:
-   import kb
-   path=doc['url'].split('/blob/main/')[-1]
-   assert doc['text']==kb.absolutize(kb.read(path),str(Path(path).parent)),'stale HF document '+path
-  assert (ROOT/'huggingface/raw/brand-library.md').read_text()=='\n\n'.join(render().values()),'stale HF reading copy'
 if __name__=='__main__':
  validate()
  if '--check' not in sys.argv:

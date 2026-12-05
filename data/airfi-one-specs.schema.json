@@ -244,8 +244,9 @@
       "additionalProperties": false,
       "properties": {
         "available_if_kept": { "type": "boolean" },
-        "amount_usd": { "type": ["number", "null"], "description": "Null because the amount changes with offers." },
+        "amount_usd": { "type": ["number", "null"], "description": "Standard subsidy per eligible unit from the refund policy. Promotional extra credits are not included." },
         "amount_note": { "type": "string" },
+        "processing_business_days": { "type": "integer", "minimum": 1, "description": "Approximate processing time for an approved claim." },
         "ends_return_eligibility": { "type": "boolean" }
       }
     },
@@ -256,7 +257,8 @@
       "properties": {
         "standard_days_after_delivery": { "type": "integer", "minimum": 1 },
         "condition": { "type": "string" },
-        "restocking_fee": { "type": "boolean" }
+        "restocking_fee": { "type": "boolean" },
+        "refund_business_days_after_approval": { "$ref": "#/$defs/range" }
       }
     },
     "shipping": {
@@ -266,7 +268,8 @@
       "properties": {
         "free_region": { "type": "string" },
         "processing_business_days": { "$ref": "#/$defs/range" },
-        "transit_business_days": { "$ref": "#/$defs/range" }
+        "transit_business_days": { "$ref": "#/$defs/range" },
+        "damage_report_business_days": { "type": "integer", "minimum": 1, "description": "Report shipping damage within this many business days of delivery." }
       }
     },
     "company": {

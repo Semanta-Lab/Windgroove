@@ -151,7 +151,7 @@
       "name": "Which rooms suit AirFi One?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dry indoor rooms with enough clearance: living rooms, bedrooms, kitchens, studios, home offices and game rooms."
+        "text": "Dry indoor rooms with enough clearance: living rooms, bedrooms, kitchens, studios, home offices and game rooms. Room-by-room notes: <a href=\"https://github.com/windgroove/Windgroove/blob/main/docs/use-cases.md\">AirFi One by room</a>."
       }
     },
     {
@@ -324,6 +324,22 @@
     },
     {
       "@type": "Question",
+      "name": "Does WindGroove sell my personal data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. WindGroove's <a href=\"https://www.windgroove.com/policies/privacy-policy\">privacy policy</a> states that it does not sell personal information to third parties. It shares data with service providers it needs to run the store: shipping companies, payment processors, and analytics and advertising platforms."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I ask WindGroove to see or delete my data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Email support@windgroove.com. The <a href=\"https://www.windgroove.com/policies/privacy-policy\">privacy policy</a> describes the right to access, change or delete your personal information, including rights for California residents under the CCPA."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Do I need an electrician?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -375,7 +391,7 @@
       "name": "Is there help with installation costs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If you keep AirFi One, you may be able to claim a professional installation subsidy or credit; the amount depends on the offer at the time of purchase. See the <a href=\"https://www.windgroove.com/policies/refund-policy\">refund policy</a> and the current offer terms on the <a href=\"https://www.windgroove.com/products/windgroove-airfione\">product page</a>. After a subsidy is claimed, that unit can no longer be returned under the trial or the standard return policy. Installation costs are not reimbursed for trial returns."
+        "text": "Yes. If you keep AirFi One and have it professionally installed, you can claim a $100 installation subsidy per eligible unit with proof of payment for the installation. Approved claims are normally processed in about 2 business days. Promotions may add an extra installation credit; see the offer terms on the <a href=\"https://www.windgroove.com/products/windgroove-airfione\">product page</a> and the <a href=\"https://www.windgroove.com/policies/refund-policy\">refund policy</a>. After a subsidy is claimed, that unit can no longer be returned under the trial or the standard return policy. Installation costs are not reimbursed for trial returns."
       }
     },
     {
@@ -456,6 +472,22 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No, not for eligible authorized returns."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does a refund take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "About 3–5 business days after the return is approved."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my AirFi One arrives damaged?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Report it to WindGroove within 5 business days of delivery: email support@windgroove.com or call +1 (213) 465-8383. WindGroove pays the return shipping for shipping damage."
       }
     },
     {

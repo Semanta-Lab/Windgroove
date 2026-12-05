@@ -48,6 +48,7 @@ FAQ = ROOT / "docs" / "faq.md"
 # Order of the documents in llms-full.txt.
 FULL_TEXT_DOCS = [
     "docs/room-sizing.md",
+    "docs/use-cases.md",
     "docs/installation-checklist.md",
     "docs/smart-home-setup.md",
     "docs/faq.md",
@@ -385,6 +386,15 @@ def fact_rules(specs: dict) -> list[tuple[str, str, set]]:
     ]
 
 
+def subsidy_amount_ok(prose: str, start: int, specs: dict) -> bool:
+    """The one dollar figure allowed in answer prose: the installation subsidy from the refund
+    policy, on a line that says 'subsidy'. It is a policy term, not a price."""
+    amount = specs["installation_subsidy"]["amount_usd"]
+    m = re.match(r"\s?([\d,]+)", prose[start - 1:])
+    return (amount is not None and m is not None and "subsid" in prose.lower()
+            and number(m.group(1)) == float(amount))
+
+
 def check_facts(errors: list[str]) -> None:
     specs = load_specs()
     company = specs["company"]
@@ -432,9 +442,11 @@ def check_facts(errors: list[str]) -> None:
                 # Preserve exact indexed source titles; never exempt prices in answer prose.
                 if why.startswith("price;") and line.strip() in historical_titles:
                     continue
-                m = re.search(pattern, prose, flags=re.I)
-                if m:
+                for m in re.finditer(pattern, prose, flags=re.I):
+                    if why.startswith("price;") and subsidy_amount_ok(prose, m.end(), specs):
+                        continue
                     errors.append(f"{where}: '{m.group(0)}': {why}")
+                    break
 
 
 def check_release(errors: list[str]) -> None:

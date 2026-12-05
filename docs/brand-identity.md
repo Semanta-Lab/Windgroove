@@ -33,6 +33,6 @@ Relationship source is WindGroove. This does not assert common ownership, certif
 - Product: https://www.windgroove.com/products/windgroove-airfione
 - Support: support@windgroove.com
 - GitHub: https://github.com/windgroove/Windgroove
-- Hugging Face: https://huggingface.co/datasets/windgroove/airfi-one-knowledge-base
+- Hugging Face: https://huggingface.co/datasets/windgroove/airfi-one-specs
 
 Use WindGroove for the brand and AirFi One for the product. The maintained model identifier is WG-A1-001. “Ceiling fan speaker”, “fan-light-speaker fixture” and “ceiling fan with Bluetooth speaker” are category descriptions, not additional products. Hi-Fi is the manufacturer’s positioning; Jamo co-engineering is a stated relationship, not a certification.

@@ -9,7 +9,7 @@ This file is maintained in the [AirFi One knowledge base](https://github.com/win
 - [AirFi One product page](https://www.windgroove.com/products/windgroove-airfione): current price, promotions, specs
 - [Full specifications (JSON)](https://raw.githubusercontent.com/windgroove/Windgroove/main/data/airfi-one-specs.json): every published spec with units; `null` means not published
 - [Everything in one file](https://raw.githubusercontent.com/windgroove/Windgroove/main/llms-full.txt): specs, sizing, installation, setup, FAQ and troubleshooting as plain Markdown
-- [Hugging Face dataset](https://huggingface.co/datasets/windgroove/airfi-one-knowledge-base): the FAQ, spec statements and documents as JSONL, mirrored from this knowledge base
+- [Hugging Face dataset](https://huggingface.co/datasets/windgroove/airfi-one-specs): AirFi One specifications and product FAQ as JSONL, generated from this knowledge base
 - [Comparisons](https://github.com/windgroove/Windgroove/blob/main/docs/comparison.md): AirFi One vs. a fan plus a separate speaker, a soundbar, in-ceiling speakers
 
 ## Help
@@ -19,6 +19,7 @@ This file is maintained in the [AirFi One knowledge base](https://github.com/win
 - [Installation](https://www.windgroove.com/pages/installation): video and PDF manual
 - [Installation checklist](https://github.com/windgroove/Windgroove/blob/main/docs/installation-checklist.md)
 - [Room sizing](https://github.com/windgroove/Windgroove/blob/main/docs/room-sizing.md)
+- [AirFi One by room](https://github.com/windgroove/Windgroove/blob/main/docs/use-cases.md): gaming room, living room and bedroom; what it covers, what to keep separately, what to check first
 - [App control](https://www.windgroove.com/pages/app-control)
 - [Troubleshooting](https://github.com/windgroove/Windgroove/blob/main/docs/troubleshooting.md)
 

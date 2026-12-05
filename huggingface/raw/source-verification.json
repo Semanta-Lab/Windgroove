@@ -1,9 +1,0 @@
-{
-  "full_audit_date": "2026-12-01",
-  "partial_review_date": "2026-12-04",
-  "records": [
-    {"field": "control.wifi.bands_ghz", "evidence_url": "https://www.windgroove.com/pages/faq", "evidence_type": "manufacturer_website", "last_verified": "2026-12-04", "scope": "Current website describes an upgraded dual-band module; owner requested website alignment. Historical hardware revisions are not established."},
-    {"field": "faq.who-pays-return-shipping", "evidence_url": "https://www.windgroove.com/policies/refund-policy", "evidence_type": "manufacturer_policy", "last_verified": "2026-12-04", "scope": "Standard non-quality returns, eligible authorized trial returns, and confirmed defects/incorrect items/shipping damage; installation and removal remain customer costs for trial returns."}
-  ],
-  "limitations": "Other claims retain inherited verification dates. Manufacturer statements are not independent test results. A null product_revision means revision applicability has not been independently established."
-}

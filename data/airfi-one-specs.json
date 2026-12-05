@@ -1,6 +1,6 @@
 {
   "$schema": "./airfi-one-specs.schema.json",
-  "schema_version": "2.1",
+  "schema_version": "2.2",
   "last_verified": "2026-12-01",
   "confirmations": [
     {
@@ -195,14 +195,19 @@
   },
   "installation_subsidy": {
     "available_if_kept": true,
-    "amount_usd": null,
-    "amount_note": "depends on the offer at the time of purchase",
+    "amount_usd": 100,
+    "amount_note": "per eligible unit, with proof of payment for professional installation; promotions may add an extra credit",
+    "processing_business_days": 2,
     "ends_return_eligibility": true
   },
   "returns": {
     "standard_days_after_delivery": 20,
     "condition": "unused, uninstalled, original packaging, all parts",
-    "restocking_fee": false
+    "restocking_fee": false,
+    "refund_business_days_after_approval": [
+      3,
+      5
+    ]
   },
   "shipping": {
     "free_region": "48 contiguous U.S. states",
@@ -213,7 +218,8 @@
     "transit_business_days": [
       5,
       7
-    ]
+    ],
+    "damage_report_business_days": 5
   },
   "company": {
     "name": "WindGroove",

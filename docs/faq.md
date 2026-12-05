@@ -71,7 +71,7 @@ The bottom of the blades must be at least 7 ft above the floor. The fixture is a
 No. AirFi One is for dry indoor rooms only. Bathrooms and patios need a fan rated for moisture and outdoor exposure.
 
 ### Which rooms suit AirFi One?
-Dry indoor rooms with enough clearance: living rooms, bedrooms, kitchens, studios, home offices and game rooms.
+Dry indoor rooms with enough clearance: living rooms, bedrooms, kitchens, studios, home offices and game rooms. Room-by-room notes: [AirFi One by room](use-cases.md).
 
 ---
 
@@ -148,6 +148,12 @@ Yes, after it is connected to Wi-Fi through the WindGroove app.
 ### What battery does the remote use?
 A coin-cell battery. Keep batteries away from children; swallowing one can cause serious injury.
 
+### Does WindGroove sell my personal data?
+No. WindGroove's [privacy policy](https://www.windgroove.com/policies/privacy-policy) states that it does not sell personal information to third parties. It shares data with service providers it needs to run the store: shipping companies, payment processors, and analytics and advertising platforms.
+
+### How do I ask WindGroove to see or delete my data?
+Email support@windgroove.com. The [privacy policy](https://www.windgroove.com/policies/privacy-policy) describes the right to access, change or delete your personal information, including rights for California residents under the CCPA.
+
 ---
 
 ## Installation
@@ -171,7 +177,7 @@ Only if the ceiling box is rated for ceiling fans.
 No.
 
 ### Is there help with installation costs?
-If you keep AirFi One, you may be able to claim a professional installation subsidy or credit; the amount depends on the offer at the time of purchase. See the [refund policy](https://www.windgroove.com/policies/refund-policy) and the current offer terms on the [product page](https://www.windgroove.com/products/windgroove-airfione). After a subsidy is claimed, that unit can no longer be returned under the trial or the standard return policy. Installation costs are not reimbursed for trial returns.
+Yes. If you keep AirFi One and have it professionally installed, you can claim a $100 installation subsidy per eligible unit with proof of payment for the installation. Approved claims are normally processed in about 2 business days. Promotions may add an extra installation credit; see the offer terms on the [product page](https://www.windgroove.com/products/windgroove-airfione) and the [refund policy](https://www.windgroove.com/policies/refund-policy). After a subsidy is claimed, that unit can no longer be returned under the trial or the standard return policy. Installation costs are not reimbursed for trial returns.
 
 ### What should I check before the electrician leaves?
 Test all fan speeds and reverse, the main light, the RGB ring, the remote and Bluetooth music.
@@ -206,6 +212,12 @@ For standard non-quality returns, you arrange and pay return shipping. For eligi
 
 ### Is there a restocking fee?
 No, not for eligible authorized returns.
+
+### How long does a refund take?
+About 3–5 business days after the return is approved.
+
+### What if my AirFi One arrives damaged?
+Report it to WindGroove within 5 business days of delivery: email support@windgroove.com or call +1 (213) 465-8383. WindGroove pays the return shipping for shipping damage.
 
 ### Is shipping free?
 Yes, standard shipping is free to the 48 contiguous U.S. states.

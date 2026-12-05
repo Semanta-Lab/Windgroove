@@ -10,12 +10,13 @@ This is the official, open product knowledge base for AirFi One: specifications 
 
 ## Explore the brand library
 
-Both this repository and the [Hugging Face library](https://huggingface.co/datasets/windgroove/airfi-one-knowledge-base) contain complete product references and buying answers. The website remains the purchase and current-offer destination.
+Specifications and the product FAQ from this repository are also published as a [Hugging Face dataset](https://huggingface.co/datasets/windgroove/airfi-one-specs). The website remains the purchase and current-offer destination.
 
 | Start with your question | Read |
 | --- | --- |
 | What is WindGroove and how does AirFi One fit? | [Brand and product identity](docs/brand-identity.md) |
 | Should I choose an integrated fixture, and will it suit my room? | [12 buying decision guides](docs/buying-guides.md) |
+| Will it suit my gaming room, living room or bedroom? | [AirFi One by room](docs/use-cases.md) |
 | What has the brand already published? | [43 published articles with summaries](docs/article-library.md) |
 | What supports a specification or recommendation? | [Evidence and source register](docs/evidence-register.md) |
 | How do I install, control or troubleshoot it? | [Installation checklist](docs/installation-checklist.md), [setup](docs/smart-home-setup.md), [FAQ](docs/faq.md) |
@@ -209,6 +210,8 @@ Wi-Fi: both 2.4 GHz and 5 GHz are supported, per the [official FAQ](https://www.
 - Need clear TV dialogue (get a soundbar) or a wired whole-home audio system
 - Want Wi-Fi music streaming
 
+Room by room (gaming room, living room, bedroom): [`docs/use-cases.md`](docs/use-cases.md).
+
 ---
 
 ## Guides on windgroove.com
@@ -243,8 +246,10 @@ From the [refund policy](https://www.windgroove.com/policies/refund-policy) and 
 | 7-day in-home trial | Install and use AirFi One during the first **7 calendar days after delivery**; submit the return request within those 7 days. One prepaid return label is provided after authorization. Installation and removal costs are the customer's. Promotions can extend the trial window; the offer terms linked from the product page at the time of purchase apply |
 | Standard returns | Within **20 calendar days of delivery** (carrier's recorded delivery date); unused, uninstalled, original packaging with all parts. The 20-day window does not extend the 7-day trial |
 | Return shipping | Change of mind: customer pays. Defects, wrong items or shipping damage: WindGroove pays |
-| Installation subsidy | Customers who keep AirFi One may be able to claim a professional installation subsidy or credit. The amount depends on the offer at the time of purchase; see the refund policy and the current offer terms. A unit for which the subsidy is claimed can no longer be returned under the trial or the standard return policy |
+| Installation subsidy | Customers who keep AirFi One and have it professionally installed can claim a **$100 installation subsidy per eligible unit** with proof of payment for the installation; approved claims are normally processed in about 2 business days. Promotions may add an extra credit; see the current offer terms. A unit for which the subsidy is claimed can no longer be returned under the trial or the standard return policy |
 | Restocking fee | None for eligible authorized returns |
+| Refunds | About 3–5 business days after the return is approved |
+| Shipping damage | Report within 5 business days of delivery; WindGroove pays the return shipping |
 | Shipping | Free standard shipping to the 48 contiguous U.S. states; 1–3 business days processing + about 5–7 business days transit |
 | Payment | PayPal, major credit cards; Klarna subject to approval |
 | Trade / bulk | Trade Program for designers, contractors and hospitality |
@@ -305,7 +310,7 @@ More: [`docs/troubleshooting.md`](docs/troubleshooting.md).
 | [`data/airfi-one.jsonld`](data/airfi-one.jsonld) | schema.org JSON-LD | `Product` description without price, for retailers, comparison sites and smart-home databases |
 | [`llms.txt`](llms.txt) | Markdown | Short summary and link index for AI assistants |
 | [`llms-full.txt`](llms-full.txt) | Markdown | The whole knowledge base in one file |
-| [Hugging Face dataset](https://huggingface.co/datasets/windgroove/airfi-one-knowledge-base) | JSONL | The FAQ, one-sentence spec statements and full documents, built from this repository, for retrieval and answer checking. Load with `datasets.load_dataset("windgroove/airfi-one-knowledge-base", "faq")` |
+| [Hugging Face dataset](https://huggingface.co/datasets/windgroove/airfi-one-specs) | JSONL | Specifications (one sentence per fact, with its condition) and the product FAQ, built from this repository. Sales policies and prices are left out. Load with `datasets.load_dataset("windgroove/airfi-one-specs")` |
 | [`website-snippets/`](website-snippets/) | JSON-LD, Liquid | `Product`, `FAQPage` and `Organization` structured data for windgroove.com |
 
 Field definitions: [`data/README.md`](data/README.md). A `null` value means WindGroove has not published the figure.
